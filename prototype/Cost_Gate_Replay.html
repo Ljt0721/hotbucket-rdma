@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang=en><meta charset=utf-8><title>Replica decision • Trial 3</title>
+
+<style>body{margin:auto;max-width:1120px;padding:1.5vh 4vw;font:clamp(16px,min(1.5vw,2.35vh),22px)/1.35 Arial;color:#112f49}h1{font-size:1.65em;margin:.4em 0}p{margin:.55em 0}button{cursor:pointer;background:white;border:1px solid #9db0b9;color:#112f49;font:inherit;padding:.35em .65em;border-radius:4px;margin:.15em .25em .15em 0}button[aria-pressed=true],th{background:#112f49;color:white}small{color:#436072}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:.26em .55em;text-align:right}tr:nth-child(even){background:#eff5f8}th:first-child,td:first-child{text-align:left}tr.pick{background:#00796f;color:white}strong{color:#00796f}pre{font-size:.73em;white-space:pre-wrap;overflow-wrap:anywhere}button:focus-visible{outline:3px solid orange}main{margin-top:1em}</style>
+
+<small>FYP defence &nbsp; / &nbsp; Trial 3 &nbsp; / &nbsp; Scenario 531001 &nbsp; / &nbsp; Pass 0 &nbsp; / &nbsp; Window 60 &nbsp; / &nbsp; 1 MiB</small>
+
+<h1>How many replicas should the controller install?</h1>
+
+<nav id="menu"></nav><main id="view"></main>
+
+<script>
+
+const d={"scores":[[0,0,0,0,0],[1,153.18977850929377,41.94336135584464,8.94,33.00336135584464],[2,261.4037390644628,71.57234375584991,17.88,53.69234375584992],[3,261.4037390644628,71.57234375584991,26.82,44.752343755849914],[4,261.4037390644628,71.57234375584991,35.76,35.812343755849916],[5,261.4037390644628,71.57234375584991,44.699999999999996,26.87234375584992],[6,261.4037390644628,71.57234375584991,53.64,17.932343755849914],[7,261.4037390644628,71.57234375584991,62.58,8.992343755849916],[8,241.6259826899725,66.15719406051447,71.52,-5.362805939485526]],"plan":[[103,4],[87,2],[102,7],[104,14],[119,1],[86,9],[88,5],[120,15]],"results":[["lstm_20",8,2.2139,77.1555,828.564,907.9334],["none",0,0.0001,0.0002,922.6683,922.6686000000001],["lstm_20_gate",2,2.2372,19.1127,804.1109,825.4608000000001]],"code":"// Cost gate: how many of the ordered copies are worth their price? The relief of the busiest service is estimated with the\n// forecast reads and the last observed writes, scaled to a relief per batch, and priced with earlier unit costs.\nvoid Gate(std::vector<Copy>& plan, const std::vector<double>& p, const std::int32_t* seen, const std::int32_t* writes, const Input& in, std::size_t nodes) {\n    double sum = 0, seen_sum = 0; for (int b = 0; b < B; ++b) { sum += std::max(0.0, p[static_cast<std::size_t>(b)]); seen_sum += seen[b]; }\n    const double volume = sum > 0 ? in.rate * seen_sum / sum : 0; std::vector<double> load(nodes);\n    for (int b = 0; b < B; ++b) load[static_cast<std::size_t>(in.node_of[b])] += volume * std::max(0.0, p[static_cast<std::size_t>(b)]) + in.rate * writes[b];\n    const double before = *std::max_element(load.begin(), load.end()); double best = 0; std::size_t keep = 0;\n    for (std::size_t k = 0; k < plan.size(); ++k) {\n        const double half = volume * std::max(0.0, p[plan[k].bucket]) / 2; load[static_cast<std::size_t>(in.node_of[plan[k].bucket])] -= half; load[plan[k].target] += half + in.rate * writes[plan[k].bucket];\n        const double net = in.scale * in.request_ms * (before - *std::max_element(load.begin(), load.end())) - static_cast<double>(k + 1) * in.copy_ms;\n        if (net > best) { best = net; keep = k + 1; }\n    }\n    plan.resize(keep);\n}","events":[{"index":"0","arm":"lstm_20","rank":"0","cell":"103","target":"4","ms":"9.2556"},{"index":"0","arm":"lstm_20","rank":"1","cell":"87","target":"2","ms":"9.9873"},{"index":"0","arm":"lstm_20","rank":"2","cell":"102","target":"7","ms":"8.9922"},{"index":"0","arm":"lstm_20","rank":"3","cell":"104","target":"14","ms":"10.3065"},{"index":"0","arm":"lstm_20","rank":"4","cell":"119","target":"1","ms":"9.0940"},{"index":"0","arm":"lstm_20","rank":"5","cell":"86","target":"9","ms":"9.3662"},{"index":"0","arm":"lstm_20","rank":"6","cell":"88","target":"5","ms":"10.4090"},{"index":"0","arm":"lstm_20","rank":"7","cell":"120","target":"15","ms":"9.6768"},{"index":"0","arm":"last_1_gate","rank":"0","cell":"87","target":"4","ms":"9.2843"},{"index":"0","arm":"lstm_20_gate","rank":"0","cell":"103","target":"4","ms":"9.3144"},{"index":"0","arm":"lstm_20_gate","rank":"1","cell":"87","target":"2","ms":"9.7762"},{"index":"0","arm":"last_20_gate","rank":"0","cell":"103","target":"7","ms":"9.6106"},{"index":"0","arm":"last_20_gate","rank":"1","cell":"119","target":"1","ms":"8.7824"},{"index":"0","arm":"ff_20_gate","rank":"0","cell":"103","target":"4","ms":"9.1114"},{"index":"0","arm":"ff_20_gate","rank":"1","cell":"87","target":"2","ms":"10.2014"}]},menu=document.querySelector('#menu'),v=document.querySelector('#view');
+
+function table(h,rr,k=-1){return '<table><thead><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rr.map((r,i)=>'<tr class="'+(i===k?'pick':'')+'">'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+
+function scoredRows(){
+ return d.scores.map(([copies,relief])=>{
+   const service=0.74*0.370*relief,cost=8.94*copies
+   return [copies,relief,service,cost,service-cost]
+ })
+}
+function bestPrefix(){
+
+  let best=0, keep=0
+
+  for(const [copies,relief,service,cost,net] of scoredRows()){
+
+    
+
+    if(net>best){ best=net; keep=copies }
+
+  }
+
+  return keep
+
+}
+
+function inspect(k){v.innerHTML='<strong>Python reconstructed peak relief offline. The browser calculates net savings.</strong><p>Net saving = 0.74 × peak relief × 0.370 ms − copies × 8.94 ms</p>'+table(['Copies','Fewer peak requests','Service saving (ms)','Copy cost (ms)','Net saving (ms)'],scoredRows().map(([i,...s])=>[i,...s.map(n=>n.toFixed(2))]),k)+'<p>Inspect a plan &nbsp;'+d.scores.map(([j])=>'<button aria-pressed="'+(j===k)+'" onclick="inspect('+j+')">'+j+'</button>').join('')+'<button onclick="inspect(bestPrefix())">Best plan</button></p><p><strong>'+scoredRows()[k][4].toFixed(2)+' ms predicted saving.</strong> '+(k>0?'Buckets in order: '+d.plan.slice(0,k).map(a=>a[0]).join(', '):'No copies.')+'</p><small>Best plan checks all nine scores and keeps the shorter plan on a tie. Only the cloud logs report measured times.</small>'}
+
+function show(i){[...menu.children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));if(!i)return inspect(0);
+
+if(i===1){const ev=d.events.filter(a=>a.arm==='lstm_20_gate');v.innerHTML='<strong>Recorded installation events</strong><p>The gated plan kept the first two entries of the fixed LSTM plan.</p>'+table(['Rank','Bucket','Destination','Fixed copy (ms)','Gated copy (ms)'],d.events.filter(a=>a.arm==='lstm_20').map((a,j)=>[j+1,a.cell,'Node '+a.target,a.ms,ev[j]?.ms??'Skipped']))+'<p>Both plans chose the same destinations for buckets 103 and 87.</p><small>Source: large-sleep-b0-s531001.tgz / copies.csv, index 0. Per-copy timings differ from the full installation timer.</small>'}
+
+if(i===2)v.innerHTML='<strong>Measured time on the cloud machines</strong><p>These three policies served the same 14,778 requests.</p>'+table(['Policy','Copies','Plan (ms)','Install (ms)','Serve (ms)','Total (ms)'],d.results.map(([a,n,...s])=>[({none:'No copying',lstm_20:'Fixed eight',lstm_20_gate:'Cost check'})[a],n,...s.map(x=>x.toFixed(2))]),2)+'<p>In this window, the cost check saved <strong>82.47 ms</strong> over eight copies and <strong>97.21 ms</strong> over no copying.</p><p>Against no copying, the estimate was 53.69 ms. Measured service savings after installation were 99.44 ms. Extra planning reduced that saving to 97.21 ms.</p><small>Source: windows.csv, index 0. Totals use unrounded times. The other LSTM plan lengths have estimates only.</small>';
+
+if(i===3)v.innerHTML='<strong>From one window to ten independent scenarios</strong><p>Baseline: fixed eight. Six windows per scenario. Services on A, B and C rotated by pass (6/5/5, 5/6/5, 5/5/6).</p>'+table(['Sample','Policy','Copies','Install','Serve','Total'],[['531001','Fixed eight','8','75.88','569.88','648.06'],['531001','Cost check','1.00','9.47','577.65','589.40'],['All ten','Fixed eight','8','76.37','546.21','624.84'],['All ten','Cost check','1.82','17.15','559.25','578.66']],3)+'<p>The paired saving was 58.65 ms in scenario 531001 and <strong>46.17 ms</strong> across all ten scenarios. The 95% interval was 34.31 to 58.04 ms.</p><small>Source: analysis/scenarios.csv, means.csv and primary.csv, test 4. Totals include planning. Differences use original precision.</small>';
+
+if(i===4){v.innerHTML='<strong>Original C++ controller</strong><p>Gate keeps the shortest prefix with the highest positive net saving.</p><pre></pre><small>source/rdma/v1_gate_main.cpp, lines 136–149. Offline reconstruction uses inputs/m20.bin and inputs/large-sleep-b0-s531001.bin. The eight bucket IDs and destinations and the two retained copies match the archived logs.</small>';v.querySelector('pre').textContent=d.code}}
+
+;['1. Score plans','2. Verify copies','3. Check times','4. Compare means','5. Read code'].forEach((a,i)=>{let b=document.createElement('button');b.textContent=a;b.onclick=()=>show(i);menu.append(b)});show(0)
+
+</script></html>
+
+
