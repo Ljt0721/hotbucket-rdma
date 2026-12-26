@@ -1,0 +1,572 @@
+[
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 0,
+    "scenario": 531001,
+    "file": "large-sleep-b0-s531001.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 1,
+    "scenario": 531001,
+    "file": "large-sleep-b1-s531001.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 2,
+    "scenario": 531001,
+    "file": "large-sleep-b2-s531001.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 0,
+    "scenario": 531002,
+    "file": "large-sleep-b0-s531002.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 1,
+    "scenario": 531002,
+    "file": "large-sleep-b1-s531002.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 2,
+    "scenario": 531002,
+    "file": "large-sleep-b2-s531002.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 0,
+    "scenario": 531003,
+    "file": "large-sleep-b0-s531003.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 1,
+    "scenario": 531003,
+    "file": "large-sleep-b1-s531003.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 2,
+    "scenario": 531003,
+    "file": "large-sleep-b2-s531003.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 0,
+    "scenario": 531004,
+    "file": "large-sleep-b0-s531004.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 1,
+    "scenario": 531004,
+    "file": "large-sleep-b1-s531004.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 2,
+    "scenario": 531004,
+    "file": "large-sleep-b2-s531004.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 0,
+    "scenario": 531005,
+    "file": "large-sleep-b0-s531005.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 1,
+    "scenario": 531005,
+    "file": "large-sleep-b1-s531005.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 2,
+    "scenario": 531005,
+    "file": "large-sleep-b2-s531005.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 0,
+    "scenario": 531006,
+    "file": "large-sleep-b0-s531006.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 1,
+    "scenario": 531006,
+    "file": "large-sleep-b1-s531006.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 2,
+    "scenario": 531006,
+    "file": "large-sleep-b2-s531006.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 0,
+    "scenario": 531007,
+    "file": "large-sleep-b0-s531007.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 1,
+    "scenario": 531007,
+    "file": "large-sleep-b1-s531007.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 2,
+    "scenario": 531007,
+    "file": "large-sleep-b2-s531007.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 0,
+    "scenario": 531008,
+    "file": "large-sleep-b0-s531008.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 1,
+    "scenario": 531008,
+    "file": "large-sleep-b1-s531008.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 2,
+    "scenario": 531008,
+    "file": "large-sleep-b2-s531008.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 0,
+    "scenario": 531009,
+    "file": "large-sleep-b0-s531009.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 1,
+    "scenario": 531009,
+    "file": "large-sleep-b1-s531009.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 2,
+    "scenario": 531009,
+    "file": "large-sleep-b2-s531009.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 0,
+    "scenario": 531010,
+    "file": "large-sleep-b0-s531010.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 1,
+    "scenario": 531010,
+    "file": "large-sleep-b1-s531010.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  },
+  {
+    "phase": "large",
+    "wait": "sleep",
+    "block": 2,
+    "scenario": 531010,
+    "file": "large-sleep-b2-s531010.bin",
+    "value_bytes": 2656,
+    "windows": 6,
+    "arms": [
+      "none",
+      "last_1_gate",
+      "last_20_gate",
+      "ff_20_gate",
+      "lstm_20_gate",
+      "lstm_20"
+    ],
+    "copy_price": 8.94,
+    "request_price": 0.37
+  }
+]

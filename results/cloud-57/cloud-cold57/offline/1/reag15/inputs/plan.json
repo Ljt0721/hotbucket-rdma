@@ -1,0 +1,12 @@
+{
+  "nodes": 3,
+  "buckets": 80,
+  "active": 15,
+  "windows": 16,
+  "horizon": 3,
+  "ttl": 3,
+  "threshold": 20,
+  "forecast_min_gets": 0,
+  "read_batch_size": 32,
+  "workload_sha256": "c14050851e770511667e575cbf2e6314598d2b1948a49683ee3b3fbd205f6914"
+}

@@ -1,0 +1,773 @@
+{
+  "order": [
+    {
+      "case": "main0",
+      "arm": "always",
+      "block": -1,
+      "label": "b0-main0-always"
+    },
+    {
+      "case": "main0",
+      "arm": "ridge",
+      "block": -1,
+      "label": "b0-main0-ridge"
+    },
+    {
+      "case": "main0",
+      "arm": "analytic",
+      "block": -1,
+      "label": "b0-main0-analytic"
+    },
+    {
+      "case": "main0",
+      "arm": "forest",
+      "block": -1,
+      "label": "b0-main0-forest"
+    },
+    {
+      "case": "main0",
+      "arm": "tree",
+      "block": -1,
+      "label": "b0-main0-tree"
+    },
+    {
+      "case": "main0",
+      "arm": "none",
+      "block": -1,
+      "label": "b0-main0-none"
+    },
+    {
+      "case": "main2",
+      "arm": "ridge",
+      "block": -1,
+      "label": "b0-main2-ridge"
+    },
+    {
+      "case": "main2",
+      "arm": "forest",
+      "block": -1,
+      "label": "b0-main2-forest"
+    },
+    {
+      "case": "main2",
+      "arm": "tree",
+      "block": -1,
+      "label": "b0-main2-tree"
+    },
+    {
+      "case": "main2",
+      "arm": "none",
+      "block": -1,
+      "label": "b0-main2-none"
+    },
+    {
+      "case": "main2",
+      "arm": "always",
+      "block": -1,
+      "label": "b0-main2-always"
+    },
+    {
+      "case": "main2",
+      "arm": "analytic",
+      "block": -1,
+      "label": "b0-main2-analytic"
+    },
+    {
+      "case": "main1",
+      "arm": "none",
+      "block": -1,
+      "label": "b0-main1-none"
+    },
+    {
+      "case": "main1",
+      "arm": "forest",
+      "block": -1,
+      "label": "b0-main1-forest"
+    },
+    {
+      "case": "main1",
+      "arm": "always",
+      "block": -1,
+      "label": "b0-main1-always"
+    },
+    {
+      "case": "main1",
+      "arm": "ridge",
+      "block": -1,
+      "label": "b0-main1-ridge"
+    },
+    {
+      "case": "main1",
+      "arm": "tree",
+      "block": -1,
+      "label": "b0-main1-tree"
+    },
+    {
+      "case": "main1",
+      "arm": "analytic",
+      "block": -1,
+      "label": "b0-main1-analytic"
+    },
+    {
+      "case": "main0",
+      "arm": "tree",
+      "block": 0,
+      "label": "b1-main0-tree"
+    },
+    {
+      "case": "main0",
+      "arm": "analytic",
+      "block": 0,
+      "label": "b1-main0-analytic"
+    },
+    {
+      "case": "main0",
+      "arm": "forest",
+      "block": 0,
+      "label": "b1-main0-forest"
+    },
+    {
+      "case": "main0",
+      "arm": "ridge",
+      "block": 0,
+      "label": "b1-main0-ridge"
+    },
+    {
+      "case": "main0",
+      "arm": "always",
+      "block": 0,
+      "label": "b1-main0-always"
+    },
+    {
+      "case": "main0",
+      "arm": "none",
+      "block": 0,
+      "label": "b1-main0-none"
+    },
+    {
+      "case": "main1",
+      "arm": "tree",
+      "block": 0,
+      "label": "b1-main1-tree"
+    },
+    {
+      "case": "main1",
+      "arm": "none",
+      "block": 0,
+      "label": "b1-main1-none"
+    },
+    {
+      "case": "main1",
+      "arm": "always",
+      "block": 0,
+      "label": "b1-main1-always"
+    },
+    {
+      "case": "main1",
+      "arm": "analytic",
+      "block": 0,
+      "label": "b1-main1-analytic"
+    },
+    {
+      "case": "main1",
+      "arm": "forest",
+      "block": 0,
+      "label": "b1-main1-forest"
+    },
+    {
+      "case": "main1",
+      "arm": "ridge",
+      "block": 0,
+      "label": "b1-main1-ridge"
+    },
+    {
+      "case": "main2",
+      "arm": "none",
+      "block": 0,
+      "label": "b1-main2-none"
+    },
+    {
+      "case": "main2",
+      "arm": "always",
+      "block": 0,
+      "label": "b1-main2-always"
+    },
+    {
+      "case": "main2",
+      "arm": "ridge",
+      "block": 0,
+      "label": "b1-main2-ridge"
+    },
+    {
+      "case": "main2",
+      "arm": "forest",
+      "block": 0,
+      "label": "b1-main2-forest"
+    },
+    {
+      "case": "main2",
+      "arm": "analytic",
+      "block": 0,
+      "label": "b1-main2-analytic"
+    },
+    {
+      "case": "main2",
+      "arm": "tree",
+      "block": 0,
+      "label": "b1-main2-tree"
+    },
+    {
+      "case": "main1",
+      "arm": "none",
+      "block": 1,
+      "label": "b2-main1-none"
+    },
+    {
+      "case": "main1",
+      "arm": "analytic",
+      "block": 1,
+      "label": "b2-main1-analytic"
+    },
+    {
+      "case": "main1",
+      "arm": "tree",
+      "block": 1,
+      "label": "b2-main1-tree"
+    },
+    {
+      "case": "main1",
+      "arm": "ridge",
+      "block": 1,
+      "label": "b2-main1-ridge"
+    },
+    {
+      "case": "main1",
+      "arm": "always",
+      "block": 1,
+      "label": "b2-main1-always"
+    },
+    {
+      "case": "main1",
+      "arm": "forest",
+      "block": 1,
+      "label": "b2-main1-forest"
+    },
+    {
+      "case": "main0",
+      "arm": "none",
+      "block": 1,
+      "label": "b2-main0-none"
+    },
+    {
+      "case": "main0",
+      "arm": "always",
+      "block": 1,
+      "label": "b2-main0-always"
+    },
+    {
+      "case": "main0",
+      "arm": "ridge",
+      "block": 1,
+      "label": "b2-main0-ridge"
+    },
+    {
+      "case": "main0",
+      "arm": "forest",
+      "block": 1,
+      "label": "b2-main0-forest"
+    },
+    {
+      "case": "main0",
+      "arm": "analytic",
+      "block": 1,
+      "label": "b2-main0-analytic"
+    },
+    {
+      "case": "main0",
+      "arm": "tree",
+      "block": 1,
+      "label": "b2-main0-tree"
+    },
+    {
+      "case": "main2",
+      "arm": "always",
+      "block": 1,
+      "label": "b2-main2-always"
+    },
+    {
+      "case": "main2",
+      "arm": "forest",
+      "block": 1,
+      "label": "b2-main2-forest"
+    },
+    {
+      "case": "main2",
+      "arm": "none",
+      "block": 1,
+      "label": "b2-main2-none"
+    },
+    {
+      "case": "main2",
+      "arm": "tree",
+      "block": 1,
+      "label": "b2-main2-tree"
+    },
+    {
+      "case": "main2",
+      "arm": "ridge",
+      "block": 1,
+      "label": "b2-main2-ridge"
+    },
+    {
+      "case": "main2",
+      "arm": "analytic",
+      "block": 1,
+      "label": "b2-main2-analytic"
+    },
+    {
+      "case": "main0",
+      "arm": "analytic",
+      "block": 2,
+      "label": "b3-main0-analytic"
+    },
+    {
+      "case": "main0",
+      "arm": "ridge",
+      "block": 2,
+      "label": "b3-main0-ridge"
+    },
+    {
+      "case": "main0",
+      "arm": "tree",
+      "block": 2,
+      "label": "b3-main0-tree"
+    },
+    {
+      "case": "main0",
+      "arm": "none",
+      "block": 2,
+      "label": "b3-main0-none"
+    },
+    {
+      "case": "main0",
+      "arm": "forest",
+      "block": 2,
+      "label": "b3-main0-forest"
+    },
+    {
+      "case": "main0",
+      "arm": "always",
+      "block": 2,
+      "label": "b3-main0-always"
+    },
+    {
+      "case": "main2",
+      "arm": "forest",
+      "block": 2,
+      "label": "b3-main2-forest"
+    },
+    {
+      "case": "main2",
+      "arm": "tree",
+      "block": 2,
+      "label": "b3-main2-tree"
+    },
+    {
+      "case": "main2",
+      "arm": "always",
+      "block": 2,
+      "label": "b3-main2-always"
+    },
+    {
+      "case": "main2",
+      "arm": "analytic",
+      "block": 2,
+      "label": "b3-main2-analytic"
+    },
+    {
+      "case": "main2",
+      "arm": "none",
+      "block": 2,
+      "label": "b3-main2-none"
+    },
+    {
+      "case": "main2",
+      "arm": "ridge",
+      "block": 2,
+      "label": "b3-main2-ridge"
+    },
+    {
+      "case": "main1",
+      "arm": "forest",
+      "block": 2,
+      "label": "b3-main1-forest"
+    },
+    {
+      "case": "main1",
+      "arm": "always",
+      "block": 2,
+      "label": "b3-main1-always"
+    },
+    {
+      "case": "main1",
+      "arm": "ridge",
+      "block": 2,
+      "label": "b3-main1-ridge"
+    },
+    {
+      "case": "main1",
+      "arm": "tree",
+      "block": 2,
+      "label": "b3-main1-tree"
+    },
+    {
+      "case": "main1",
+      "arm": "analytic",
+      "block": 2,
+      "label": "b3-main1-analytic"
+    },
+    {
+      "case": "main1",
+      "arm": "none",
+      "block": 2,
+      "label": "b3-main1-none"
+    },
+    {
+      "case": "main1",
+      "arm": "ridge",
+      "block": 3,
+      "label": "b4-main1-ridge"
+    },
+    {
+      "case": "main1",
+      "arm": "forest",
+      "block": 3,
+      "label": "b4-main1-forest"
+    },
+    {
+      "case": "main1",
+      "arm": "analytic",
+      "block": 3,
+      "label": "b4-main1-analytic"
+    },
+    {
+      "case": "main1",
+      "arm": "always",
+      "block": 3,
+      "label": "b4-main1-always"
+    },
+    {
+      "case": "main1",
+      "arm": "none",
+      "block": 3,
+      "label": "b4-main1-none"
+    },
+    {
+      "case": "main1",
+      "arm": "tree",
+      "block": 3,
+      "label": "b4-main1-tree"
+    },
+    {
+      "case": "main0",
+      "arm": "always",
+      "block": 3,
+      "label": "b4-main0-always"
+    },
+    {
+      "case": "main0",
+      "arm": "forest",
+      "block": 3,
+      "label": "b4-main0-forest"
+    },
+    {
+      "case": "main0",
+      "arm": "none",
+      "block": 3,
+      "label": "b4-main0-none"
+    },
+    {
+      "case": "main0",
+      "arm": "tree",
+      "block": 3,
+      "label": "b4-main0-tree"
+    },
+    {
+      "case": "main0",
+      "arm": "ridge",
+      "block": 3,
+      "label": "b4-main0-ridge"
+    },
+    {
+      "case": "main0",
+      "arm": "analytic",
+      "block": 3,
+      "label": "b4-main0-analytic"
+    },
+    {
+      "case": "main2",
+      "arm": "tree",
+      "block": 3,
+      "label": "b4-main2-tree"
+    },
+    {
+      "case": "main2",
+      "arm": "analytic",
+      "block": 3,
+      "label": "b4-main2-analytic"
+    },
+    {
+      "case": "main2",
+      "arm": "forest",
+      "block": 3,
+      "label": "b4-main2-forest"
+    },
+    {
+      "case": "main2",
+      "arm": "ridge",
+      "block": 3,
+      "label": "b4-main2-ridge"
+    },
+    {
+      "case": "main2",
+      "arm": "always",
+      "block": 3,
+      "label": "b4-main2-always"
+    },
+    {
+      "case": "main2",
+      "arm": "none",
+      "block": 3,
+      "label": "b4-main2-none"
+    },
+    {
+      "case": "main0",
+      "arm": "ridge",
+      "block": 4,
+      "label": "b5-main0-ridge"
+    },
+    {
+      "case": "main0",
+      "arm": "none",
+      "block": 4,
+      "label": "b5-main0-none"
+    },
+    {
+      "case": "main0",
+      "arm": "analytic",
+      "block": 4,
+      "label": "b5-main0-analytic"
+    },
+    {
+      "case": "main0",
+      "arm": "always",
+      "block": 4,
+      "label": "b5-main0-always"
+    },
+    {
+      "case": "main0",
+      "arm": "tree",
+      "block": 4,
+      "label": "b5-main0-tree"
+    },
+    {
+      "case": "main0",
+      "arm": "forest",
+      "block": 4,
+      "label": "b5-main0-forest"
+    },
+    {
+      "case": "main1",
+      "arm": "always",
+      "block": 4,
+      "label": "b5-main1-always"
+    },
+    {
+      "case": "main1",
+      "arm": "tree",
+      "block": 4,
+      "label": "b5-main1-tree"
+    },
+    {
+      "case": "main1",
+      "arm": "forest",
+      "block": 4,
+      "label": "b5-main1-forest"
+    },
+    {
+      "case": "main1",
+      "arm": "none",
+      "block": 4,
+      "label": "b5-main1-none"
+    },
+    {
+      "case": "main1",
+      "arm": "ridge",
+      "block": 4,
+      "label": "b5-main1-ridge"
+    },
+    {
+      "case": "main1",
+      "arm": "analytic",
+      "block": 4,
+      "label": "b5-main1-analytic"
+    },
+    {
+      "case": "main2",
+      "arm": "ridge",
+      "block": 4,
+      "label": "b5-main2-ridge"
+    },
+    {
+      "case": "main2",
+      "arm": "none",
+      "block": 4,
+      "label": "b5-main2-none"
+    },
+    {
+      "case": "main2",
+      "arm": "analytic",
+      "block": 4,
+      "label": "b5-main2-analytic"
+    },
+    {
+      "case": "main2",
+      "arm": "always",
+      "block": 4,
+      "label": "b5-main2-always"
+    },
+    {
+      "case": "main2",
+      "arm": "tree",
+      "block": 4,
+      "label": "b5-main2-tree"
+    },
+    {
+      "case": "main2",
+      "arm": "forest",
+      "block": 4,
+      "label": "b5-main2-forest"
+    },
+    {
+      "case": "main0",
+      "arm": "forest",
+      "block": 5,
+      "label": "b6-main0-forest"
+    },
+    {
+      "case": "main0",
+      "arm": "tree",
+      "block": 5,
+      "label": "b6-main0-tree"
+    },
+    {
+      "case": "main0",
+      "arm": "always",
+      "block": 5,
+      "label": "b6-main0-always"
+    },
+    {
+      "case": "main0",
+      "arm": "analytic",
+      "block": 5,
+      "label": "b6-main0-analytic"
+    },
+    {
+      "case": "main0",
+      "arm": "none",
+      "block": 5,
+      "label": "b6-main0-none"
+    },
+    {
+      "case": "main0",
+      "arm": "ridge",
+      "block": 5,
+      "label": "b6-main0-ridge"
+    },
+    {
+      "case": "main2",
+      "arm": "analytic",
+      "block": 5,
+      "label": "b6-main2-analytic"
+    },
+    {
+      "case": "main2",
+      "arm": "ridge",
+      "block": 5,
+      "label": "b6-main2-ridge"
+    },
+    {
+      "case": "main2",
+      "arm": "tree",
+      "block": 5,
+      "label": "b6-main2-tree"
+    },
+    {
+      "case": "main2",
+      "arm": "none",
+      "block": 5,
+      "label": "b6-main2-none"
+    },
+    {
+      "case": "main2",
+      "arm": "forest",
+      "block": 5,
+      "label": "b6-main2-forest"
+    },
+    {
+      "case": "main2",
+      "arm": "always",
+      "block": 5,
+      "label": "b6-main2-always"
+    },
+    {
+      "case": "main1",
+      "arm": "analytic",
+      "block": 5,
+      "label": "b6-main1-analytic"
+    },
+    {
+      "case": "main1",
+      "arm": "ridge",
+      "block": 5,
+      "label": "b6-main1-ridge"
+    },
+    {
+      "case": "main1",
+      "arm": "none",
+      "block": 5,
+      "label": "b6-main1-none"
+    },
+    {
+      "case": "main1",
+      "arm": "forest",
+      "block": 5,
+      "label": "b6-main1-forest"
+    },
+    {
+      "case": "main1",
+      "arm": "tree",
+      "block": 5,
+      "label": "b6-main1-tree"
+    },
+    {
+      "case": "main1",
+      "arm": "always",
+      "block": 5,
+      "label": "b6-main1-always"
+    }
+  ],
+  "arms": [
+    "none",
+    "always",
+    "analytic",
+    "ridge",
+    "tree",
+    "forest"
+  ],
+  "cases": [
+    "main0",
+    "main1",
+    "main2"
+  ]
+}

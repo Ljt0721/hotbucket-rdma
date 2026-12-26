@@ -1,0 +1,53 @@
+{
+  "scanned": 20001,
+  "valid": 19992,
+  "quarantined": [
+    {
+      "line": 288,
+      "reason": "unsupported valid operation CAS"
+    },
+    {
+      "line": 5564,
+      "reason": "unsupported valid operation CAS"
+    },
+    {
+      "line": 6513,
+      "reason": "unsupported valid operation CAS"
+    },
+    {
+      "line": 6551,
+      "reason": "unsupported valid operation CAS"
+    },
+    {
+      "line": 6561,
+      "reason": "unsupported valid operation CAS"
+    },
+    {
+      "line": 6667,
+      "reason": "unsupported valid operation CAS"
+    },
+    {
+      "line": 14024,
+      "reason": "unsupported valid operation CAS"
+    },
+    {
+      "line": 15895,
+      "reason": "unsupported valid operation CAS"
+    },
+    {
+      "line": 18709,
+      "reason": "unsupported valid operation CAS"
+    }
+  ],
+  "repeated_identical_rows_preserved": 428,
+  "zero_sizes": 105,
+  "sizes_bytes_percentiles": [
+    0.0,
+    335.0,
+    623.0,
+    767.0
+  ],
+  "timestamp_reversals_preserved": 1,
+  "missing_fields_imputed": 0,
+  "note": "GETS uses GET; ADD uses conditional CREATE; CAS excluded as unsupported. Retain published order and extreme sizes. Payload standardized."
+}

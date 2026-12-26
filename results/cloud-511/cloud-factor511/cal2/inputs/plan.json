@@ -1,0 +1,7 @@
+{
+  "nodes": 3,
+  "buckets": 80,
+  "horizon": 3,
+  "windows": 108,
+  "workload_sha256": "67d4e97dd25b8c06193dfd381fc6db3af94a6e38cac55c671c23dfd411a30e9d"
+}

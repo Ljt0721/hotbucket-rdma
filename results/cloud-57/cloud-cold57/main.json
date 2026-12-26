@@ -1,0 +1,1702 @@
+{
+  "seed": 571223,
+  "order": [
+    {
+      "case": "rnha80",
+      "arm": "two",
+      "block": -1,
+      "label": "b0-rnha80-two"
+    },
+    {
+      "case": "rnha80",
+      "arm": "prior",
+      "block": -1,
+      "label": "b0-rnha80-prior"
+    },
+    {
+      "case": "rnha80",
+      "arm": "reuse",
+      "block": -1,
+      "label": "b0-rnha80-reuse"
+    },
+    {
+      "case": "rnha80",
+      "arm": "none",
+      "block": -1,
+      "label": "b0-rnha80-none"
+    },
+    {
+      "case": "rnha80",
+      "arm": "gate",
+      "block": -1,
+      "label": "b0-rnha80-gate"
+    },
+    {
+      "case": "reag15",
+      "arm": "gate",
+      "block": -1,
+      "label": "b0-reag15-gate"
+    },
+    {
+      "case": "reag15",
+      "arm": "reuse",
+      "block": -1,
+      "label": "b0-reag15-reuse"
+    },
+    {
+      "case": "reag15",
+      "arm": "none",
+      "block": -1,
+      "label": "b0-reag15-none"
+    },
+    {
+      "case": "reag15",
+      "arm": "two",
+      "block": -1,
+      "label": "b0-reag15-two"
+    },
+    {
+      "case": "reag15",
+      "arm": "prior",
+      "block": -1,
+      "label": "b0-reag15-prior"
+    },
+    {
+      "case": "persistent",
+      "arm": "two",
+      "block": -1,
+      "label": "b0-persistent-two"
+    },
+    {
+      "case": "persistent",
+      "arm": "prior",
+      "block": -1,
+      "label": "b0-persistent-prior"
+    },
+    {
+      "case": "persistent",
+      "arm": "reuse",
+      "block": -1,
+      "label": "b0-persistent-reuse"
+    },
+    {
+      "case": "persistent",
+      "arm": "gate",
+      "block": -1,
+      "label": "b0-persistent-gate"
+    },
+    {
+      "case": "persistent",
+      "arm": "none",
+      "block": -1,
+      "label": "b0-persistent-none"
+    },
+    {
+      "case": "transient",
+      "arm": "gate",
+      "block": -1,
+      "label": "b0-transient-gate"
+    },
+    {
+      "case": "transient",
+      "arm": "reuse",
+      "block": -1,
+      "label": "b0-transient-reuse"
+    },
+    {
+      "case": "transient",
+      "arm": "none",
+      "block": -1,
+      "label": "b0-transient-none"
+    },
+    {
+      "case": "transient",
+      "arm": "two",
+      "block": -1,
+      "label": "b0-transient-two"
+    },
+    {
+      "case": "transient",
+      "arm": "prior",
+      "block": -1,
+      "label": "b0-transient-prior"
+    },
+    {
+      "case": "rnha15",
+      "arm": "prior",
+      "block": -1,
+      "label": "b0-rnha15-prior"
+    },
+    {
+      "case": "rnha15",
+      "arm": "two",
+      "block": -1,
+      "label": "b0-rnha15-two"
+    },
+    {
+      "case": "rnha15",
+      "arm": "reuse",
+      "block": -1,
+      "label": "b0-rnha15-reuse"
+    },
+    {
+      "case": "rnha15",
+      "arm": "none",
+      "block": -1,
+      "label": "b0-rnha15-none"
+    },
+    {
+      "case": "rnha15",
+      "arm": "gate",
+      "block": -1,
+      "label": "b0-rnha15-gate"
+    },
+    {
+      "case": "rprn80",
+      "arm": "none",
+      "block": -1,
+      "label": "b0-rprn80-none"
+    },
+    {
+      "case": "rprn80",
+      "arm": "prior",
+      "block": -1,
+      "label": "b0-rprn80-prior"
+    },
+    {
+      "case": "rprn80",
+      "arm": "reuse",
+      "block": -1,
+      "label": "b0-rprn80-reuse"
+    },
+    {
+      "case": "rprn80",
+      "arm": "gate",
+      "block": -1,
+      "label": "b0-rprn80-gate"
+    },
+    {
+      "case": "rprn80",
+      "arm": "two",
+      "block": -1,
+      "label": "b0-rprn80-two"
+    },
+    {
+      "case": "reag80",
+      "arm": "prior",
+      "block": -1,
+      "label": "b0-reag80-prior"
+    },
+    {
+      "case": "reag80",
+      "arm": "gate",
+      "block": -1,
+      "label": "b0-reag80-gate"
+    },
+    {
+      "case": "reag80",
+      "arm": "none",
+      "block": -1,
+      "label": "b0-reag80-none"
+    },
+    {
+      "case": "reag80",
+      "arm": "reuse",
+      "block": -1,
+      "label": "b0-reag80-reuse"
+    },
+    {
+      "case": "reag80",
+      "arm": "two",
+      "block": -1,
+      "label": "b0-reag80-two"
+    },
+    {
+      "case": "rprn15",
+      "arm": "none",
+      "block": -1,
+      "label": "b0-rprn15-none"
+    },
+    {
+      "case": "rprn15",
+      "arm": "two",
+      "block": -1,
+      "label": "b0-rprn15-two"
+    },
+    {
+      "case": "rprn15",
+      "arm": "gate",
+      "block": -1,
+      "label": "b0-rprn15-gate"
+    },
+    {
+      "case": "rprn15",
+      "arm": "prior",
+      "block": -1,
+      "label": "b0-rprn15-prior"
+    },
+    {
+      "case": "rprn15",
+      "arm": "reuse",
+      "block": -1,
+      "label": "b0-rprn15-reuse"
+    },
+    {
+      "case": "rnha80",
+      "arm": "gate",
+      "block": 0,
+      "label": "b1-rnha80-gate"
+    },
+    {
+      "case": "rnha80",
+      "arm": "none",
+      "block": 0,
+      "label": "b1-rnha80-none"
+    },
+    {
+      "case": "rnha80",
+      "arm": "reuse",
+      "block": 0,
+      "label": "b1-rnha80-reuse"
+    },
+    {
+      "case": "rnha80",
+      "arm": "two",
+      "block": 0,
+      "label": "b1-rnha80-two"
+    },
+    {
+      "case": "rnha80",
+      "arm": "prior",
+      "block": 0,
+      "label": "b1-rnha80-prior"
+    },
+    {
+      "case": "reag15",
+      "arm": "reuse",
+      "block": 0,
+      "label": "b1-reag15-reuse"
+    },
+    {
+      "case": "reag15",
+      "arm": "two",
+      "block": 0,
+      "label": "b1-reag15-two"
+    },
+    {
+      "case": "reag15",
+      "arm": "none",
+      "block": 0,
+      "label": "b1-reag15-none"
+    },
+    {
+      "case": "reag15",
+      "arm": "gate",
+      "block": 0,
+      "label": "b1-reag15-gate"
+    },
+    {
+      "case": "reag15",
+      "arm": "prior",
+      "block": 0,
+      "label": "b1-reag15-prior"
+    },
+    {
+      "case": "rprn80",
+      "arm": "two",
+      "block": 0,
+      "label": "b1-rprn80-two"
+    },
+    {
+      "case": "rprn80",
+      "arm": "prior",
+      "block": 0,
+      "label": "b1-rprn80-prior"
+    },
+    {
+      "case": "rprn80",
+      "arm": "none",
+      "block": 0,
+      "label": "b1-rprn80-none"
+    },
+    {
+      "case": "rprn80",
+      "arm": "gate",
+      "block": 0,
+      "label": "b1-rprn80-gate"
+    },
+    {
+      "case": "rprn80",
+      "arm": "reuse",
+      "block": 0,
+      "label": "b1-rprn80-reuse"
+    },
+    {
+      "case": "rprn15",
+      "arm": "two",
+      "block": 0,
+      "label": "b1-rprn15-two"
+    },
+    {
+      "case": "rprn15",
+      "arm": "gate",
+      "block": 0,
+      "label": "b1-rprn15-gate"
+    },
+    {
+      "case": "rprn15",
+      "arm": "reuse",
+      "block": 0,
+      "label": "b1-rprn15-reuse"
+    },
+    {
+      "case": "rprn15",
+      "arm": "none",
+      "block": 0,
+      "label": "b1-rprn15-none"
+    },
+    {
+      "case": "rprn15",
+      "arm": "prior",
+      "block": 0,
+      "label": "b1-rprn15-prior"
+    },
+    {
+      "case": "rnha15",
+      "arm": "none",
+      "block": 0,
+      "label": "b1-rnha15-none"
+    },
+    {
+      "case": "rnha15",
+      "arm": "two",
+      "block": 0,
+      "label": "b1-rnha15-two"
+    },
+    {
+      "case": "rnha15",
+      "arm": "prior",
+      "block": 0,
+      "label": "b1-rnha15-prior"
+    },
+    {
+      "case": "rnha15",
+      "arm": "gate",
+      "block": 0,
+      "label": "b1-rnha15-gate"
+    },
+    {
+      "case": "rnha15",
+      "arm": "reuse",
+      "block": 0,
+      "label": "b1-rnha15-reuse"
+    },
+    {
+      "case": "persistent",
+      "arm": "none",
+      "block": 0,
+      "label": "b1-persistent-none"
+    },
+    {
+      "case": "persistent",
+      "arm": "two",
+      "block": 0,
+      "label": "b1-persistent-two"
+    },
+    {
+      "case": "persistent",
+      "arm": "gate",
+      "block": 0,
+      "label": "b1-persistent-gate"
+    },
+    {
+      "case": "persistent",
+      "arm": "reuse",
+      "block": 0,
+      "label": "b1-persistent-reuse"
+    },
+    {
+      "case": "persistent",
+      "arm": "prior",
+      "block": 0,
+      "label": "b1-persistent-prior"
+    },
+    {
+      "case": "reag80",
+      "arm": "reuse",
+      "block": 0,
+      "label": "b1-reag80-reuse"
+    },
+    {
+      "case": "reag80",
+      "arm": "prior",
+      "block": 0,
+      "label": "b1-reag80-prior"
+    },
+    {
+      "case": "reag80",
+      "arm": "none",
+      "block": 0,
+      "label": "b1-reag80-none"
+    },
+    {
+      "case": "reag80",
+      "arm": "two",
+      "block": 0,
+      "label": "b1-reag80-two"
+    },
+    {
+      "case": "reag80",
+      "arm": "gate",
+      "block": 0,
+      "label": "b1-reag80-gate"
+    },
+    {
+      "case": "transient",
+      "arm": "gate",
+      "block": 0,
+      "label": "b1-transient-gate"
+    },
+    {
+      "case": "transient",
+      "arm": "none",
+      "block": 0,
+      "label": "b1-transient-none"
+    },
+    {
+      "case": "transient",
+      "arm": "reuse",
+      "block": 0,
+      "label": "b1-transient-reuse"
+    },
+    {
+      "case": "transient",
+      "arm": "two",
+      "block": 0,
+      "label": "b1-transient-two"
+    },
+    {
+      "case": "transient",
+      "arm": "prior",
+      "block": 0,
+      "label": "b1-transient-prior"
+    },
+    {
+      "case": "transient",
+      "arm": "none",
+      "block": 1,
+      "label": "b2-transient-none"
+    },
+    {
+      "case": "transient",
+      "arm": "reuse",
+      "block": 1,
+      "label": "b2-transient-reuse"
+    },
+    {
+      "case": "transient",
+      "arm": "prior",
+      "block": 1,
+      "label": "b2-transient-prior"
+    },
+    {
+      "case": "transient",
+      "arm": "two",
+      "block": 1,
+      "label": "b2-transient-two"
+    },
+    {
+      "case": "transient",
+      "arm": "gate",
+      "block": 1,
+      "label": "b2-transient-gate"
+    },
+    {
+      "case": "rprn15",
+      "arm": "gate",
+      "block": 1,
+      "label": "b2-rprn15-gate"
+    },
+    {
+      "case": "rprn15",
+      "arm": "prior",
+      "block": 1,
+      "label": "b2-rprn15-prior"
+    },
+    {
+      "case": "rprn15",
+      "arm": "two",
+      "block": 1,
+      "label": "b2-rprn15-two"
+    },
+    {
+      "case": "rprn15",
+      "arm": "none",
+      "block": 1,
+      "label": "b2-rprn15-none"
+    },
+    {
+      "case": "rprn15",
+      "arm": "reuse",
+      "block": 1,
+      "label": "b2-rprn15-reuse"
+    },
+    {
+      "case": "reag80",
+      "arm": "gate",
+      "block": 1,
+      "label": "b2-reag80-gate"
+    },
+    {
+      "case": "reag80",
+      "arm": "reuse",
+      "block": 1,
+      "label": "b2-reag80-reuse"
+    },
+    {
+      "case": "reag80",
+      "arm": "prior",
+      "block": 1,
+      "label": "b2-reag80-prior"
+    },
+    {
+      "case": "reag80",
+      "arm": "none",
+      "block": 1,
+      "label": "b2-reag80-none"
+    },
+    {
+      "case": "reag80",
+      "arm": "two",
+      "block": 1,
+      "label": "b2-reag80-two"
+    },
+    {
+      "case": "persistent",
+      "arm": "gate",
+      "block": 1,
+      "label": "b2-persistent-gate"
+    },
+    {
+      "case": "persistent",
+      "arm": "reuse",
+      "block": 1,
+      "label": "b2-persistent-reuse"
+    },
+    {
+      "case": "persistent",
+      "arm": "prior",
+      "block": 1,
+      "label": "b2-persistent-prior"
+    },
+    {
+      "case": "persistent",
+      "arm": "none",
+      "block": 1,
+      "label": "b2-persistent-none"
+    },
+    {
+      "case": "persistent",
+      "arm": "two",
+      "block": 1,
+      "label": "b2-persistent-two"
+    },
+    {
+      "case": "rnha80",
+      "arm": "prior",
+      "block": 1,
+      "label": "b2-rnha80-prior"
+    },
+    {
+      "case": "rnha80",
+      "arm": "none",
+      "block": 1,
+      "label": "b2-rnha80-none"
+    },
+    {
+      "case": "rnha80",
+      "arm": "gate",
+      "block": 1,
+      "label": "b2-rnha80-gate"
+    },
+    {
+      "case": "rnha80",
+      "arm": "two",
+      "block": 1,
+      "label": "b2-rnha80-two"
+    },
+    {
+      "case": "rnha80",
+      "arm": "reuse",
+      "block": 1,
+      "label": "b2-rnha80-reuse"
+    },
+    {
+      "case": "rprn80",
+      "arm": "gate",
+      "block": 1,
+      "label": "b2-rprn80-gate"
+    },
+    {
+      "case": "rprn80",
+      "arm": "reuse",
+      "block": 1,
+      "label": "b2-rprn80-reuse"
+    },
+    {
+      "case": "rprn80",
+      "arm": "two",
+      "block": 1,
+      "label": "b2-rprn80-two"
+    },
+    {
+      "case": "rprn80",
+      "arm": "prior",
+      "block": 1,
+      "label": "b2-rprn80-prior"
+    },
+    {
+      "case": "rprn80",
+      "arm": "none",
+      "block": 1,
+      "label": "b2-rprn80-none"
+    },
+    {
+      "case": "rnha15",
+      "arm": "none",
+      "block": 1,
+      "label": "b2-rnha15-none"
+    },
+    {
+      "case": "rnha15",
+      "arm": "prior",
+      "block": 1,
+      "label": "b2-rnha15-prior"
+    },
+    {
+      "case": "rnha15",
+      "arm": "gate",
+      "block": 1,
+      "label": "b2-rnha15-gate"
+    },
+    {
+      "case": "rnha15",
+      "arm": "reuse",
+      "block": 1,
+      "label": "b2-rnha15-reuse"
+    },
+    {
+      "case": "rnha15",
+      "arm": "two",
+      "block": 1,
+      "label": "b2-rnha15-two"
+    },
+    {
+      "case": "reag15",
+      "arm": "two",
+      "block": 1,
+      "label": "b2-reag15-two"
+    },
+    {
+      "case": "reag15",
+      "arm": "none",
+      "block": 1,
+      "label": "b2-reag15-none"
+    },
+    {
+      "case": "reag15",
+      "arm": "gate",
+      "block": 1,
+      "label": "b2-reag15-gate"
+    },
+    {
+      "case": "reag15",
+      "arm": "prior",
+      "block": 1,
+      "label": "b2-reag15-prior"
+    },
+    {
+      "case": "reag15",
+      "arm": "reuse",
+      "block": 1,
+      "label": "b2-reag15-reuse"
+    },
+    {
+      "case": "rnha80",
+      "arm": "none",
+      "block": 2,
+      "label": "b3-rnha80-none"
+    },
+    {
+      "case": "rnha80",
+      "arm": "gate",
+      "block": 2,
+      "label": "b3-rnha80-gate"
+    },
+    {
+      "case": "rnha80",
+      "arm": "two",
+      "block": 2,
+      "label": "b3-rnha80-two"
+    },
+    {
+      "case": "rnha80",
+      "arm": "reuse",
+      "block": 2,
+      "label": "b3-rnha80-reuse"
+    },
+    {
+      "case": "rnha80",
+      "arm": "prior",
+      "block": 2,
+      "label": "b3-rnha80-prior"
+    },
+    {
+      "case": "reag80",
+      "arm": "reuse",
+      "block": 2,
+      "label": "b3-reag80-reuse"
+    },
+    {
+      "case": "reag80",
+      "arm": "prior",
+      "block": 2,
+      "label": "b3-reag80-prior"
+    },
+    {
+      "case": "reag80",
+      "arm": "two",
+      "block": 2,
+      "label": "b3-reag80-two"
+    },
+    {
+      "case": "reag80",
+      "arm": "none",
+      "block": 2,
+      "label": "b3-reag80-none"
+    },
+    {
+      "case": "reag80",
+      "arm": "gate",
+      "block": 2,
+      "label": "b3-reag80-gate"
+    },
+    {
+      "case": "reag15",
+      "arm": "prior",
+      "block": 2,
+      "label": "b3-reag15-prior"
+    },
+    {
+      "case": "reag15",
+      "arm": "reuse",
+      "block": 2,
+      "label": "b3-reag15-reuse"
+    },
+    {
+      "case": "reag15",
+      "arm": "two",
+      "block": 2,
+      "label": "b3-reag15-two"
+    },
+    {
+      "case": "reag15",
+      "arm": "none",
+      "block": 2,
+      "label": "b3-reag15-none"
+    },
+    {
+      "case": "reag15",
+      "arm": "gate",
+      "block": 2,
+      "label": "b3-reag15-gate"
+    },
+    {
+      "case": "transient",
+      "arm": "two",
+      "block": 2,
+      "label": "b3-transient-two"
+    },
+    {
+      "case": "transient",
+      "arm": "gate",
+      "block": 2,
+      "label": "b3-transient-gate"
+    },
+    {
+      "case": "transient",
+      "arm": "none",
+      "block": 2,
+      "label": "b3-transient-none"
+    },
+    {
+      "case": "transient",
+      "arm": "reuse",
+      "block": 2,
+      "label": "b3-transient-reuse"
+    },
+    {
+      "case": "transient",
+      "arm": "prior",
+      "block": 2,
+      "label": "b3-transient-prior"
+    },
+    {
+      "case": "persistent",
+      "arm": "two",
+      "block": 2,
+      "label": "b3-persistent-two"
+    },
+    {
+      "case": "persistent",
+      "arm": "gate",
+      "block": 2,
+      "label": "b3-persistent-gate"
+    },
+    {
+      "case": "persistent",
+      "arm": "reuse",
+      "block": 2,
+      "label": "b3-persistent-reuse"
+    },
+    {
+      "case": "persistent",
+      "arm": "prior",
+      "block": 2,
+      "label": "b3-persistent-prior"
+    },
+    {
+      "case": "persistent",
+      "arm": "none",
+      "block": 2,
+      "label": "b3-persistent-none"
+    },
+    {
+      "case": "rnha15",
+      "arm": "reuse",
+      "block": 2,
+      "label": "b3-rnha15-reuse"
+    },
+    {
+      "case": "rnha15",
+      "arm": "two",
+      "block": 2,
+      "label": "b3-rnha15-two"
+    },
+    {
+      "case": "rnha15",
+      "arm": "none",
+      "block": 2,
+      "label": "b3-rnha15-none"
+    },
+    {
+      "case": "rnha15",
+      "arm": "prior",
+      "block": 2,
+      "label": "b3-rnha15-prior"
+    },
+    {
+      "case": "rnha15",
+      "arm": "gate",
+      "block": 2,
+      "label": "b3-rnha15-gate"
+    },
+    {
+      "case": "rprn15",
+      "arm": "two",
+      "block": 2,
+      "label": "b3-rprn15-two"
+    },
+    {
+      "case": "rprn15",
+      "arm": "none",
+      "block": 2,
+      "label": "b3-rprn15-none"
+    },
+    {
+      "case": "rprn15",
+      "arm": "reuse",
+      "block": 2,
+      "label": "b3-rprn15-reuse"
+    },
+    {
+      "case": "rprn15",
+      "arm": "gate",
+      "block": 2,
+      "label": "b3-rprn15-gate"
+    },
+    {
+      "case": "rprn15",
+      "arm": "prior",
+      "block": 2,
+      "label": "b3-rprn15-prior"
+    },
+    {
+      "case": "rprn80",
+      "arm": "reuse",
+      "block": 2,
+      "label": "b3-rprn80-reuse"
+    },
+    {
+      "case": "rprn80",
+      "arm": "none",
+      "block": 2,
+      "label": "b3-rprn80-none"
+    },
+    {
+      "case": "rprn80",
+      "arm": "prior",
+      "block": 2,
+      "label": "b3-rprn80-prior"
+    },
+    {
+      "case": "rprn80",
+      "arm": "two",
+      "block": 2,
+      "label": "b3-rprn80-two"
+    },
+    {
+      "case": "rprn80",
+      "arm": "gate",
+      "block": 2,
+      "label": "b3-rprn80-gate"
+    },
+    {
+      "case": "rnha15",
+      "arm": "two",
+      "block": 3,
+      "label": "b4-rnha15-two"
+    },
+    {
+      "case": "rnha15",
+      "arm": "none",
+      "block": 3,
+      "label": "b4-rnha15-none"
+    },
+    {
+      "case": "rnha15",
+      "arm": "prior",
+      "block": 3,
+      "label": "b4-rnha15-prior"
+    },
+    {
+      "case": "rnha15",
+      "arm": "gate",
+      "block": 3,
+      "label": "b4-rnha15-gate"
+    },
+    {
+      "case": "rnha15",
+      "arm": "reuse",
+      "block": 3,
+      "label": "b4-rnha15-reuse"
+    },
+    {
+      "case": "reag80",
+      "arm": "prior",
+      "block": 3,
+      "label": "b4-reag80-prior"
+    },
+    {
+      "case": "reag80",
+      "arm": "none",
+      "block": 3,
+      "label": "b4-reag80-none"
+    },
+    {
+      "case": "reag80",
+      "arm": "two",
+      "block": 3,
+      "label": "b4-reag80-two"
+    },
+    {
+      "case": "reag80",
+      "arm": "gate",
+      "block": 3,
+      "label": "b4-reag80-gate"
+    },
+    {
+      "case": "reag80",
+      "arm": "reuse",
+      "block": 3,
+      "label": "b4-reag80-reuse"
+    },
+    {
+      "case": "transient",
+      "arm": "prior",
+      "block": 3,
+      "label": "b4-transient-prior"
+    },
+    {
+      "case": "transient",
+      "arm": "two",
+      "block": 3,
+      "label": "b4-transient-two"
+    },
+    {
+      "case": "transient",
+      "arm": "gate",
+      "block": 3,
+      "label": "b4-transient-gate"
+    },
+    {
+      "case": "transient",
+      "arm": "none",
+      "block": 3,
+      "label": "b4-transient-none"
+    },
+    {
+      "case": "transient",
+      "arm": "reuse",
+      "block": 3,
+      "label": "b4-transient-reuse"
+    },
+    {
+      "case": "rnha80",
+      "arm": "reuse",
+      "block": 3,
+      "label": "b4-rnha80-reuse"
+    },
+    {
+      "case": "rnha80",
+      "arm": "prior",
+      "block": 3,
+      "label": "b4-rnha80-prior"
+    },
+    {
+      "case": "rnha80",
+      "arm": "none",
+      "block": 3,
+      "label": "b4-rnha80-none"
+    },
+    {
+      "case": "rnha80",
+      "arm": "gate",
+      "block": 3,
+      "label": "b4-rnha80-gate"
+    },
+    {
+      "case": "rnha80",
+      "arm": "two",
+      "block": 3,
+      "label": "b4-rnha80-two"
+    },
+    {
+      "case": "rprn80",
+      "arm": "none",
+      "block": 3,
+      "label": "b4-rprn80-none"
+    },
+    {
+      "case": "rprn80",
+      "arm": "gate",
+      "block": 3,
+      "label": "b4-rprn80-gate"
+    },
+    {
+      "case": "rprn80",
+      "arm": "reuse",
+      "block": 3,
+      "label": "b4-rprn80-reuse"
+    },
+    {
+      "case": "rprn80",
+      "arm": "two",
+      "block": 3,
+      "label": "b4-rprn80-two"
+    },
+    {
+      "case": "rprn80",
+      "arm": "prior",
+      "block": 3,
+      "label": "b4-rprn80-prior"
+    },
+    {
+      "case": "reag15",
+      "arm": "gate",
+      "block": 3,
+      "label": "b4-reag15-gate"
+    },
+    {
+      "case": "reag15",
+      "arm": "prior",
+      "block": 3,
+      "label": "b4-reag15-prior"
+    },
+    {
+      "case": "reag15",
+      "arm": "reuse",
+      "block": 3,
+      "label": "b4-reag15-reuse"
+    },
+    {
+      "case": "reag15",
+      "arm": "two",
+      "block": 3,
+      "label": "b4-reag15-two"
+    },
+    {
+      "case": "reag15",
+      "arm": "none",
+      "block": 3,
+      "label": "b4-reag15-none"
+    },
+    {
+      "case": "rprn15",
+      "arm": "none",
+      "block": 3,
+      "label": "b4-rprn15-none"
+    },
+    {
+      "case": "rprn15",
+      "arm": "reuse",
+      "block": 3,
+      "label": "b4-rprn15-reuse"
+    },
+    {
+      "case": "rprn15",
+      "arm": "gate",
+      "block": 3,
+      "label": "b4-rprn15-gate"
+    },
+    {
+      "case": "rprn15",
+      "arm": "prior",
+      "block": 3,
+      "label": "b4-rprn15-prior"
+    },
+    {
+      "case": "rprn15",
+      "arm": "two",
+      "block": 3,
+      "label": "b4-rprn15-two"
+    },
+    {
+      "case": "persistent",
+      "arm": "reuse",
+      "block": 3,
+      "label": "b4-persistent-reuse"
+    },
+    {
+      "case": "persistent",
+      "arm": "prior",
+      "block": 3,
+      "label": "b4-persistent-prior"
+    },
+    {
+      "case": "persistent",
+      "arm": "none",
+      "block": 3,
+      "label": "b4-persistent-none"
+    },
+    {
+      "case": "persistent",
+      "arm": "two",
+      "block": 3,
+      "label": "b4-persistent-two"
+    },
+    {
+      "case": "persistent",
+      "arm": "gate",
+      "block": 3,
+      "label": "b4-persistent-gate"
+    },
+    {
+      "case": "transient",
+      "arm": "gate",
+      "block": 4,
+      "label": "b5-transient-gate"
+    },
+    {
+      "case": "transient",
+      "arm": "none",
+      "block": 4,
+      "label": "b5-transient-none"
+    },
+    {
+      "case": "transient",
+      "arm": "reuse",
+      "block": 4,
+      "label": "b5-transient-reuse"
+    },
+    {
+      "case": "transient",
+      "arm": "prior",
+      "block": 4,
+      "label": "b5-transient-prior"
+    },
+    {
+      "case": "transient",
+      "arm": "two",
+      "block": 4,
+      "label": "b5-transient-two"
+    },
+    {
+      "case": "persistent",
+      "arm": "gate",
+      "block": 4,
+      "label": "b5-persistent-gate"
+    },
+    {
+      "case": "persistent",
+      "arm": "two",
+      "block": 4,
+      "label": "b5-persistent-two"
+    },
+    {
+      "case": "persistent",
+      "arm": "none",
+      "block": 4,
+      "label": "b5-persistent-none"
+    },
+    {
+      "case": "persistent",
+      "arm": "prior",
+      "block": 4,
+      "label": "b5-persistent-prior"
+    },
+    {
+      "case": "persistent",
+      "arm": "reuse",
+      "block": 4,
+      "label": "b5-persistent-reuse"
+    },
+    {
+      "case": "rnha80",
+      "arm": "gate",
+      "block": 4,
+      "label": "b5-rnha80-gate"
+    },
+    {
+      "case": "rnha80",
+      "arm": "two",
+      "block": 4,
+      "label": "b5-rnha80-two"
+    },
+    {
+      "case": "rnha80",
+      "arm": "reuse",
+      "block": 4,
+      "label": "b5-rnha80-reuse"
+    },
+    {
+      "case": "rnha80",
+      "arm": "prior",
+      "block": 4,
+      "label": "b5-rnha80-prior"
+    },
+    {
+      "case": "rnha80",
+      "arm": "none",
+      "block": 4,
+      "label": "b5-rnha80-none"
+    },
+    {
+      "case": "rnha15",
+      "arm": "gate",
+      "block": 4,
+      "label": "b5-rnha15-gate"
+    },
+    {
+      "case": "rnha15",
+      "arm": "reuse",
+      "block": 4,
+      "label": "b5-rnha15-reuse"
+    },
+    {
+      "case": "rnha15",
+      "arm": "two",
+      "block": 4,
+      "label": "b5-rnha15-two"
+    },
+    {
+      "case": "rnha15",
+      "arm": "none",
+      "block": 4,
+      "label": "b5-rnha15-none"
+    },
+    {
+      "case": "rnha15",
+      "arm": "prior",
+      "block": 4,
+      "label": "b5-rnha15-prior"
+    },
+    {
+      "case": "reag15",
+      "arm": "none",
+      "block": 4,
+      "label": "b5-reag15-none"
+    },
+    {
+      "case": "reag15",
+      "arm": "gate",
+      "block": 4,
+      "label": "b5-reag15-gate"
+    },
+    {
+      "case": "reag15",
+      "arm": "prior",
+      "block": 4,
+      "label": "b5-reag15-prior"
+    },
+    {
+      "case": "reag15",
+      "arm": "reuse",
+      "block": 4,
+      "label": "b5-reag15-reuse"
+    },
+    {
+      "case": "reag15",
+      "arm": "two",
+      "block": 4,
+      "label": "b5-reag15-two"
+    },
+    {
+      "case": "rprn80",
+      "arm": "prior",
+      "block": 4,
+      "label": "b5-rprn80-prior"
+    },
+    {
+      "case": "rprn80",
+      "arm": "none",
+      "block": 4,
+      "label": "b5-rprn80-none"
+    },
+    {
+      "case": "rprn80",
+      "arm": "gate",
+      "block": 4,
+      "label": "b5-rprn80-gate"
+    },
+    {
+      "case": "rprn80",
+      "arm": "reuse",
+      "block": 4,
+      "label": "b5-rprn80-reuse"
+    },
+    {
+      "case": "rprn80",
+      "arm": "two",
+      "block": 4,
+      "label": "b5-rprn80-two"
+    },
+    {
+      "case": "rprn15",
+      "arm": "reuse",
+      "block": 4,
+      "label": "b5-rprn15-reuse"
+    },
+    {
+      "case": "rprn15",
+      "arm": "gate",
+      "block": 4,
+      "label": "b5-rprn15-gate"
+    },
+    {
+      "case": "rprn15",
+      "arm": "prior",
+      "block": 4,
+      "label": "b5-rprn15-prior"
+    },
+    {
+      "case": "rprn15",
+      "arm": "two",
+      "block": 4,
+      "label": "b5-rprn15-two"
+    },
+    {
+      "case": "rprn15",
+      "arm": "none",
+      "block": 4,
+      "label": "b5-rprn15-none"
+    },
+    {
+      "case": "reag80",
+      "arm": "none",
+      "block": 4,
+      "label": "b5-reag80-none"
+    },
+    {
+      "case": "reag80",
+      "arm": "two",
+      "block": 4,
+      "label": "b5-reag80-two"
+    },
+    {
+      "case": "reag80",
+      "arm": "gate",
+      "block": 4,
+      "label": "b5-reag80-gate"
+    },
+    {
+      "case": "reag80",
+      "arm": "reuse",
+      "block": 4,
+      "label": "b5-reag80-reuse"
+    },
+    {
+      "case": "reag80",
+      "arm": "prior",
+      "block": 4,
+      "label": "b5-reag80-prior"
+    },
+    {
+      "case": "persistent",
+      "arm": "prior",
+      "block": 5,
+      "label": "b6-persistent-prior"
+    },
+    {
+      "case": "persistent",
+      "arm": "none",
+      "block": 5,
+      "label": "b6-persistent-none"
+    },
+    {
+      "case": "persistent",
+      "arm": "two",
+      "block": 5,
+      "label": "b6-persistent-two"
+    },
+    {
+      "case": "persistent",
+      "arm": "gate",
+      "block": 5,
+      "label": "b6-persistent-gate"
+    },
+    {
+      "case": "persistent",
+      "arm": "reuse",
+      "block": 5,
+      "label": "b6-persistent-reuse"
+    },
+    {
+      "case": "transient",
+      "arm": "reuse",
+      "block": 5,
+      "label": "b6-transient-reuse"
+    },
+    {
+      "case": "transient",
+      "arm": "prior",
+      "block": 5,
+      "label": "b6-transient-prior"
+    },
+    {
+      "case": "transient",
+      "arm": "two",
+      "block": 5,
+      "label": "b6-transient-two"
+    },
+    {
+      "case": "transient",
+      "arm": "gate",
+      "block": 5,
+      "label": "b6-transient-gate"
+    },
+    {
+      "case": "transient",
+      "arm": "none",
+      "block": 5,
+      "label": "b6-transient-none"
+    },
+    {
+      "case": "rprn15",
+      "arm": "prior",
+      "block": 5,
+      "label": "b6-rprn15-prior"
+    },
+    {
+      "case": "rprn15",
+      "arm": "two",
+      "block": 5,
+      "label": "b6-rprn15-two"
+    },
+    {
+      "case": "rprn15",
+      "arm": "none",
+      "block": 5,
+      "label": "b6-rprn15-none"
+    },
+    {
+      "case": "rprn15",
+      "arm": "reuse",
+      "block": 5,
+      "label": "b6-rprn15-reuse"
+    },
+    {
+      "case": "rprn15",
+      "arm": "gate",
+      "block": 5,
+      "label": "b6-rprn15-gate"
+    },
+    {
+      "case": "rprn80",
+      "arm": "reuse",
+      "block": 5,
+      "label": "b6-rprn80-reuse"
+    },
+    {
+      "case": "rprn80",
+      "arm": "two",
+      "block": 5,
+      "label": "b6-rprn80-two"
+    },
+    {
+      "case": "rprn80",
+      "arm": "prior",
+      "block": 5,
+      "label": "b6-rprn80-prior"
+    },
+    {
+      "case": "rprn80",
+      "arm": "none",
+      "block": 5,
+      "label": "b6-rprn80-none"
+    },
+    {
+      "case": "rprn80",
+      "arm": "gate",
+      "block": 5,
+      "label": "b6-rprn80-gate"
+    },
+    {
+      "case": "reag80",
+      "arm": "two",
+      "block": 5,
+      "label": "b6-reag80-two"
+    },
+    {
+      "case": "reag80",
+      "arm": "gate",
+      "block": 5,
+      "label": "b6-reag80-gate"
+    },
+    {
+      "case": "reag80",
+      "arm": "reuse",
+      "block": 5,
+      "label": "b6-reag80-reuse"
+    },
+    {
+      "case": "reag80",
+      "arm": "prior",
+      "block": 5,
+      "label": "b6-reag80-prior"
+    },
+    {
+      "case": "reag80",
+      "arm": "none",
+      "block": 5,
+      "label": "b6-reag80-none"
+    },
+    {
+      "case": "rnha80",
+      "arm": "two",
+      "block": 5,
+      "label": "b6-rnha80-two"
+    },
+    {
+      "case": "rnha80",
+      "arm": "reuse",
+      "block": 5,
+      "label": "b6-rnha80-reuse"
+    },
+    {
+      "case": "rnha80",
+      "arm": "prior",
+      "block": 5,
+      "label": "b6-rnha80-prior"
+    },
+    {
+      "case": "rnha80",
+      "arm": "none",
+      "block": 5,
+      "label": "b6-rnha80-none"
+    },
+    {
+      "case": "rnha80",
+      "arm": "gate",
+      "block": 5,
+      "label": "b6-rnha80-gate"
+    },
+    {
+      "case": "reag15",
+      "arm": "gate",
+      "block": 5,
+      "label": "b6-reag15-gate"
+    },
+    {
+      "case": "reag15",
+      "arm": "reuse",
+      "block": 5,
+      "label": "b6-reag15-reuse"
+    },
+    {
+      "case": "reag15",
+      "arm": "prior",
+      "block": 5,
+      "label": "b6-reag15-prior"
+    },
+    {
+      "case": "reag15",
+      "arm": "two",
+      "block": 5,
+      "label": "b6-reag15-two"
+    },
+    {
+      "case": "reag15",
+      "arm": "none",
+      "block": 5,
+      "label": "b6-reag15-none"
+    },
+    {
+      "case": "rnha15",
+      "arm": "prior",
+      "block": 5,
+      "label": "b6-rnha15-prior"
+    },
+    {
+      "case": "rnha15",
+      "arm": "gate",
+      "block": 5,
+      "label": "b6-rnha15-gate"
+    },
+    {
+      "case": "rnha15",
+      "arm": "reuse",
+      "block": 5,
+      "label": "b6-rnha15-reuse"
+    },
+    {
+      "case": "rnha15",
+      "arm": "two",
+      "block": 5,
+      "label": "b6-rnha15-two"
+    },
+    {
+      "case": "rnha15",
+      "arm": "none",
+      "block": 5,
+      "label": "b6-rnha15-none"
+    }
+  ],
+  "cases": [
+    "reag80",
+    "reag15",
+    "rnha80",
+    "rnha15",
+    "rprn80",
+    "rprn15",
+    "persistent",
+    "transient"
+  ],
+  "arms": [
+    "none",
+    "gate",
+    "two",
+    "reuse",
+    "prior"
+  ]
+}

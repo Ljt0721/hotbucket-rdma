@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+/build/
+/downloads/
+/results/frozen-arrays/cloud/
+*.pem
+*.key
+.env
+*.docx
+*.pdf
+*.pptx

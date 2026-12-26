@@ -1,0 +1,11 @@
+{
+  "/root/cloud-payload56-build/persistent/inputs/workload.csv": "5a0111df4dcea1a1b4aecd9df1e41aace704d8c82f4ef67c9b203f8b8714635b",
+  "/root/cloud-payload56-build/persistent/inputs/plan.json": "8c3d706ef7aae17b061c42153a79c88e44a224fc5349ff7b9855b9521ca15604",
+  "/root/cloud-payload56-build/persistent/forecast/forecasts.csv": "25d64eff0f71ee529e3f47cfbba1ab138159697a3a9747191d93e493a185a6fa",
+  "/root/cloud-payload56-build/transient/inputs/workload.csv": "8684100f0e6a3f1fc4e23c29d588d35ca6be61ec58a98998a714855260fbf82a",
+  "/root/cloud-payload56-build/transient/inputs/plan.json": "f4da35dd91e5b3cb7c41191d0045a7852bf6b44a9fe267a363ee7bcbaa095cde",
+  "/root/cloud-payload56-build/transient/forecast/forecasts.csv": "f4605259b50469ff37da99503ea3ebd03db8967c7abfc188c2a634796ba3727a",
+  "/root/cloud-payload56-build/twitter-b/inputs/workload.csv": "76a31d75507616dd383f5125031c95ccbaa9e59e67ee2620234da00e1c7ed5e3",
+  "/root/cloud-payload56-build/twitter-b/inputs/plan.json": "bad062f57b3c461d42fc7a092f4c8eb4f7787a8536e3f2e7cab81f198f60e938",
+  "/root/cloud-payload56-build/twitter-b/forecast/forecasts.csv": "2a474fe68b7b27173dbe162e071ccc2d2ef5099fc68e4d2c5c914b6470eee513"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "plan_sha256": "bad062f57b3c461d42fc7a092f4c8eb4f7787a8536e3f2e7cab81f198f60e938",
+  "forecasts_sha256": "2a474fe68b7b27173dbe162e071ccc2d2ef5099fc68e4d2c5c914b6470eee513",
+  "checkpoint": null,
+  "checkpoint_sha256": null,
+  "total_prediction_ms": 0.16950000000015564,
+  "source_sha256": "b64d53c8019d54c6be70eb6d46fbb21e2244cdb2f0b5e4273dcdeffe225651b5",
+  "scope": "Past-only CPU frozen forecasts; separate call-time accounting, not live VM inference. Models selected by existing development MSE, never this replay's wall time."
+}

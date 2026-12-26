@@ -1,0 +1,205 @@
+{
+  "cases": [
+    "persistent",
+    "transient",
+    "twitter-b"
+  ],
+  "sizes": [
+    0,
+    1024,
+    4096
+  ],
+  "order": [
+    {
+      "case": "transient",
+      "kib": 4096,
+      "block": 0,
+      "arm": "off",
+      "label": "cal1-transient-4096-off"
+    },
+    {
+      "case": "persistent",
+      "kib": 1024,
+      "block": 0,
+      "arm": "off",
+      "label": "cal1-persistent-1024-off"
+    },
+    {
+      "case": "twitter-b",
+      "kib": 0,
+      "block": 0,
+      "arm": "off",
+      "label": "cal1-twitter-b-0-off"
+    },
+    {
+      "case": "twitter-b",
+      "kib": 4096,
+      "block": 0,
+      "arm": "off",
+      "label": "cal1-twitter-b-4096-off"
+    },
+    {
+      "case": "persistent",
+      "kib": 4096,
+      "block": 0,
+      "arm": "off",
+      "label": "cal1-persistent-4096-off"
+    },
+    {
+      "case": "twitter-b",
+      "kib": 1024,
+      "block": 0,
+      "arm": "off",
+      "label": "cal1-twitter-b-1024-off"
+    },
+    {
+      "case": "persistent",
+      "kib": 0,
+      "block": 0,
+      "arm": "off",
+      "label": "cal1-persistent-0-off"
+    },
+    {
+      "case": "transient",
+      "kib": 1024,
+      "block": 0,
+      "arm": "off",
+      "label": "cal1-transient-1024-off"
+    },
+    {
+      "case": "transient",
+      "kib": 0,
+      "block": 0,
+      "arm": "off",
+      "label": "cal1-transient-0-off"
+    },
+    {
+      "case": "persistent",
+      "kib": 4096,
+      "block": 1,
+      "arm": "off",
+      "label": "cal2-persistent-4096-off"
+    },
+    {
+      "case": "transient",
+      "kib": 1024,
+      "block": 1,
+      "arm": "off",
+      "label": "cal2-transient-1024-off"
+    },
+    {
+      "case": "persistent",
+      "kib": 0,
+      "block": 1,
+      "arm": "off",
+      "label": "cal2-persistent-0-off"
+    },
+    {
+      "case": "twitter-b",
+      "kib": 4096,
+      "block": 1,
+      "arm": "off",
+      "label": "cal2-twitter-b-4096-off"
+    },
+    {
+      "case": "transient",
+      "kib": 0,
+      "block": 1,
+      "arm": "off",
+      "label": "cal2-transient-0-off"
+    },
+    {
+      "case": "twitter-b",
+      "kib": 0,
+      "block": 1,
+      "arm": "off",
+      "label": "cal2-twitter-b-0-off"
+    },
+    {
+      "case": "twitter-b",
+      "kib": 1024,
+      "block": 1,
+      "arm": "off",
+      "label": "cal2-twitter-b-1024-off"
+    },
+    {
+      "case": "transient",
+      "kib": 4096,
+      "block": 1,
+      "arm": "off",
+      "label": "cal2-transient-4096-off"
+    },
+    {
+      "case": "persistent",
+      "kib": 1024,
+      "block": 1,
+      "arm": "off",
+      "label": "cal2-persistent-1024-off"
+    },
+    {
+      "case": "twitter-b",
+      "kib": 0,
+      "block": 2,
+      "arm": "off",
+      "label": "cal3-twitter-b-0-off"
+    },
+    {
+      "case": "transient",
+      "kib": 1024,
+      "block": 2,
+      "arm": "off",
+      "label": "cal3-transient-1024-off"
+    },
+    {
+      "case": "persistent",
+      "kib": 0,
+      "block": 2,
+      "arm": "off",
+      "label": "cal3-persistent-0-off"
+    },
+    {
+      "case": "twitter-b",
+      "kib": 4096,
+      "block": 2,
+      "arm": "off",
+      "label": "cal3-twitter-b-4096-off"
+    },
+    {
+      "case": "persistent",
+      "kib": 4096,
+      "block": 2,
+      "arm": "off",
+      "label": "cal3-persistent-4096-off"
+    },
+    {
+      "case": "transient",
+      "kib": 4096,
+      "block": 2,
+      "arm": "off",
+      "label": "cal3-transient-4096-off"
+    },
+    {
+      "case": "twitter-b",
+      "kib": 1024,
+      "block": 2,
+      "arm": "off",
+      "label": "cal3-twitter-b-1024-off"
+    },
+    {
+      "case": "persistent",
+      "kib": 1024,
+      "block": 2,
+      "arm": "off",
+      "label": "cal3-persistent-1024-off"
+    },
+    {
+      "case": "transient",
+      "kib": 0,
+      "block": 2,
+      "arm": "off",
+      "label": "cal3-transient-0-off"
+    }
+  ],
+  "seed": 562212,
+  "design": "No injected wait. Per bucket one extra cold record of 0 (absent), 1024 or 4096 KiB outside batch timer. All 80 buckets, disjoint keys. Same workload and frozen forecasts (survival LSTM for two synthetic traces, recent-window for reused Twitter B). Calibrate on three separate gate-off replays per cell before measuring. Use pooled median primary GET and mutation RPC time and median installation per cell. If no installs use same size persistent estimate. Use 0.5x, 1x, 1.5x estimate for low/on/high and 1x for off (always take best eligible) and no-action. One full warm-up then 6 measured complete blocks. Each cell all five arms, shuffled cyclic positions plus sixth random permutation. Restart 3 servers each run. Primary OFF minus ON charged batch time, secondary all arms vs no action. Pointwise paired t intervals and Holm across nine primary comparisons. No selection on results. Repeated traces not independent samples. Abort on error."
+}

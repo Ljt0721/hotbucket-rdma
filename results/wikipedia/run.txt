@@ -1,0 +1,53 @@
+Windows-10-10.0.26300-SP0 3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)] 2.5.1+cu121 2.0.2 2.3.3 NVIDIA GeForce RTX 4060 Laptop GPU
+wiki_buckets_B256.npz fd34f9ffefc6f12c2d7f464d3486ddd72c818f8e5754fe8416bbbc93ef2a2fcf
+wiki_buckets_B512.npz 0f7f66589874f090f8329ad24aff851fdfcb6df4826d5a191100d9ef692ca974
+wiki_gate.py b6539f9f14f34a1344365e46a6ac8c239b72152f6c87fbd2e07bac54d5655a42
+
+##### B=256, N=16, available days: [1, 2, 4, 6, 7, 8, 10, 11, 12, 13, 14]
+EWMA alpha chosen on validation: 0.7
+LSTM h=32 ep=30 hotw=0.0: val_loss=0.0006 val_gate=0.0443
+LSTM h=32 ep=30 hotw=0.5: val_loss=0.0010 val_gate=0.0444
+LSTM h=64 ep=40 hotw=0.5: val_loss=0.0010 val_gate=0.0442
+--- VALIDATION (days [10, 11]), mean over 4 hash layouts, hours used per layout: 23
+oracle           0.0479
+last             0.0453
+recent_window    0.0459
+ewma             0.0453
+yesterday        0.0420
+ridge_ar         0.0456
+lstm             0.0444
+LSTM - EWMA per layout: [-0.0007, -0.0004, -0.0016, -0.001]  LSTM - ridge: [-0.0002, -0.0011, -0.0034, -0.0001]
+--- EVALUATION (days [12, 13, 14]), mean over 4 hash layouts, hours used per layout: 72
+oracle           0.0462
+last             0.0457
+recent_window    0.0453
+ewma             0.0456
+yesterday        0.0446
+ridge_ar         0.0453
+lstm             0.0441
+LSTM - EWMA per layout: [-0.0013, -0.0007, -0.0013, -0.0027]  LSTM - ridge: [-0.001, -0.0005, -0.0013, -0.0022]
+
+##### B=512, N=32, available days: [1, 2, 4, 6, 7, 8, 10, 11, 12, 13, 14]
+EWMA alpha chosen on validation: 0.7
+LSTM h=32 ep=30 hotw=0.0: val_loss=0.0008 val_gate=0.0903
+LSTM h=32 ep=30 hotw=0.5: val_loss=0.0016 val_gate=0.0902
+LSTM h=64 ep=40 hotw=0.5: val_loss=0.0013 val_gate=0.0929
+--- VALIDATION (days [10, 11]), mean over 4 hash layouts, hours used per layout: 23
+oracle           0.0967
+last             0.0935
+recent_window    0.0928
+ewma             0.0935
+yesterday        0.0879
+ridge_ar         0.0947
+lstm             0.0929
+LSTM - EWMA per layout: [-0.0003, -0.0007, -0.0021, 0.0009]  LSTM - ridge: [-0.0004, -0.0004, -0.002, -0.0041]
+--- EVALUATION (days [12, 13, 14]), mean over 4 hash layouts, hours used per layout: 72
+oracle           0.0980
+last             0.0961
+recent_window    0.0961
+ewma             0.0966
+yesterday        0.0938
+ridge_ar         0.0966
+lstm             0.0962
+LSTM - EWMA per layout: [-0.0021, -0.0002, 0.0012, -0.0003]  LSTM - ridge: [-0.0017, -0.0003, 0.0001, 0.0004]
+done in 90 s (LSTM included)

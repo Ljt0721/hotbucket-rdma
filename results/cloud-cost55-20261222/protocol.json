@@ -1,0 +1,1095 @@
+{
+  "cases": [
+    "persistent",
+    "transient"
+  ],
+  "delays": [
+    0,
+    9,
+    12,
+    18,
+    30
+  ],
+  "seed": 551222,
+  "order": [
+    {
+      "block": -1,
+      "case": "transient",
+      "delay": 12,
+      "arm": "off",
+      "label": "b0-transient-d12-off"
+    },
+    {
+      "block": -1,
+      "case": "transient",
+      "delay": 12,
+      "arm": "on",
+      "label": "b0-transient-d12-on"
+    },
+    {
+      "block": -1,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "on",
+      "label": "b0-persistent-d9-on"
+    },
+    {
+      "block": -1,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "off",
+      "label": "b0-persistent-d9-off"
+    },
+    {
+      "block": -1,
+      "case": "transient",
+      "delay": 0,
+      "arm": "on",
+      "label": "b0-transient-d0-on"
+    },
+    {
+      "block": -1,
+      "case": "transient",
+      "delay": 0,
+      "arm": "off",
+      "label": "b0-transient-d0-off"
+    },
+    {
+      "block": -1,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "on",
+      "label": "b0-persistent-d0-on"
+    },
+    {
+      "block": -1,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "off",
+      "label": "b0-persistent-d0-off"
+    },
+    {
+      "block": -1,
+      "case": "transient",
+      "delay": 9,
+      "arm": "on",
+      "label": "b0-transient-d9-on"
+    },
+    {
+      "block": -1,
+      "case": "transient",
+      "delay": 9,
+      "arm": "off",
+      "label": "b0-transient-d9-off"
+    },
+    {
+      "block": -1,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "on",
+      "label": "b0-persistent-d30-on"
+    },
+    {
+      "block": -1,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "off",
+      "label": "b0-persistent-d30-off"
+    },
+    {
+      "block": -1,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "off",
+      "label": "b0-persistent-d18-off"
+    },
+    {
+      "block": -1,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "on",
+      "label": "b0-persistent-d18-on"
+    },
+    {
+      "block": -1,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "on",
+      "label": "b0-persistent-d12-on"
+    },
+    {
+      "block": -1,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "off",
+      "label": "b0-persistent-d12-off"
+    },
+    {
+      "block": -1,
+      "case": "transient",
+      "delay": 18,
+      "arm": "on",
+      "label": "b0-transient-d18-on"
+    },
+    {
+      "block": -1,
+      "case": "transient",
+      "delay": 18,
+      "arm": "off",
+      "label": "b0-transient-d18-off"
+    },
+    {
+      "block": -1,
+      "case": "transient",
+      "delay": 30,
+      "arm": "off",
+      "label": "b0-transient-d30-off"
+    },
+    {
+      "block": -1,
+      "case": "transient",
+      "delay": 30,
+      "arm": "on",
+      "label": "b0-transient-d30-on"
+    },
+    {
+      "block": -1,
+      "case": "transient",
+      "delay": 0,
+      "arm": "none",
+      "label": "b0-transient-d0-none"
+    },
+    {
+      "block": -1,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "none",
+      "label": "b0-persistent-d0-none"
+    },
+    {
+      "block": 0,
+      "case": "transient",
+      "delay": 12,
+      "arm": "on",
+      "label": "b1-transient-d12-on"
+    },
+    {
+      "block": 0,
+      "case": "transient",
+      "delay": 12,
+      "arm": "off",
+      "label": "b1-transient-d12-off"
+    },
+    {
+      "block": 0,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "off",
+      "label": "b1-persistent-d12-off"
+    },
+    {
+      "block": 0,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "on",
+      "label": "b1-persistent-d12-on"
+    },
+    {
+      "block": 0,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "on",
+      "label": "b1-persistent-d18-on"
+    },
+    {
+      "block": 0,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "off",
+      "label": "b1-persistent-d18-off"
+    },
+    {
+      "block": 0,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "off",
+      "label": "b1-persistent-d0-off"
+    },
+    {
+      "block": 0,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "on",
+      "label": "b1-persistent-d0-on"
+    },
+    {
+      "block": 0,
+      "case": "transient",
+      "delay": 30,
+      "arm": "off",
+      "label": "b1-transient-d30-off"
+    },
+    {
+      "block": 0,
+      "case": "transient",
+      "delay": 30,
+      "arm": "on",
+      "label": "b1-transient-d30-on"
+    },
+    {
+      "block": 0,
+      "case": "transient",
+      "delay": 0,
+      "arm": "none",
+      "label": "b1-transient-d0-none"
+    },
+    {
+      "block": 0,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "none",
+      "label": "b1-persistent-d0-none"
+    },
+    {
+      "block": 0,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "on",
+      "label": "b1-persistent-d30-on"
+    },
+    {
+      "block": 0,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "off",
+      "label": "b1-persistent-d30-off"
+    },
+    {
+      "block": 0,
+      "case": "transient",
+      "delay": 0,
+      "arm": "on",
+      "label": "b1-transient-d0-on"
+    },
+    {
+      "block": 0,
+      "case": "transient",
+      "delay": 0,
+      "arm": "off",
+      "label": "b1-transient-d0-off"
+    },
+    {
+      "block": 0,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "on",
+      "label": "b1-persistent-d9-on"
+    },
+    {
+      "block": 0,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "off",
+      "label": "b1-persistent-d9-off"
+    },
+    {
+      "block": 0,
+      "case": "transient",
+      "delay": 9,
+      "arm": "on",
+      "label": "b1-transient-d9-on"
+    },
+    {
+      "block": 0,
+      "case": "transient",
+      "delay": 9,
+      "arm": "off",
+      "label": "b1-transient-d9-off"
+    },
+    {
+      "block": 0,
+      "case": "transient",
+      "delay": 18,
+      "arm": "off",
+      "label": "b1-transient-d18-off"
+    },
+    {
+      "block": 0,
+      "case": "transient",
+      "delay": 18,
+      "arm": "on",
+      "label": "b1-transient-d18-on"
+    },
+    {
+      "block": 1,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "off",
+      "label": "b2-persistent-d12-off"
+    },
+    {
+      "block": 1,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "on",
+      "label": "b2-persistent-d12-on"
+    },
+    {
+      "block": 1,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "none",
+      "label": "b2-persistent-d0-none"
+    },
+    {
+      "block": 1,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "on",
+      "label": "b2-persistent-d30-on"
+    },
+    {
+      "block": 1,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "off",
+      "label": "b2-persistent-d30-off"
+    },
+    {
+      "block": 1,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "off",
+      "label": "b2-persistent-d9-off"
+    },
+    {
+      "block": 1,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "on",
+      "label": "b2-persistent-d9-on"
+    },
+    {
+      "block": 1,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "off",
+      "label": "b2-persistent-d0-off"
+    },
+    {
+      "block": 1,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "on",
+      "label": "b2-persistent-d0-on"
+    },
+    {
+      "block": 1,
+      "case": "transient",
+      "delay": 12,
+      "arm": "off",
+      "label": "b2-transient-d12-off"
+    },
+    {
+      "block": 1,
+      "case": "transient",
+      "delay": 12,
+      "arm": "on",
+      "label": "b2-transient-d12-on"
+    },
+    {
+      "block": 1,
+      "case": "transient",
+      "delay": 18,
+      "arm": "on",
+      "label": "b2-transient-d18-on"
+    },
+    {
+      "block": 1,
+      "case": "transient",
+      "delay": 18,
+      "arm": "off",
+      "label": "b2-transient-d18-off"
+    },
+    {
+      "block": 1,
+      "case": "transient",
+      "delay": 0,
+      "arm": "off",
+      "label": "b2-transient-d0-off"
+    },
+    {
+      "block": 1,
+      "case": "transient",
+      "delay": 0,
+      "arm": "on",
+      "label": "b2-transient-d0-on"
+    },
+    {
+      "block": 1,
+      "case": "transient",
+      "delay": 0,
+      "arm": "none",
+      "label": "b2-transient-d0-none"
+    },
+    {
+      "block": 1,
+      "case": "transient",
+      "delay": 30,
+      "arm": "off",
+      "label": "b2-transient-d30-off"
+    },
+    {
+      "block": 1,
+      "case": "transient",
+      "delay": 30,
+      "arm": "on",
+      "label": "b2-transient-d30-on"
+    },
+    {
+      "block": 1,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "off",
+      "label": "b2-persistent-d18-off"
+    },
+    {
+      "block": 1,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "on",
+      "label": "b2-persistent-d18-on"
+    },
+    {
+      "block": 1,
+      "case": "transient",
+      "delay": 9,
+      "arm": "off",
+      "label": "b2-transient-d9-off"
+    },
+    {
+      "block": 1,
+      "case": "transient",
+      "delay": 9,
+      "arm": "on",
+      "label": "b2-transient-d9-on"
+    },
+    {
+      "block": 2,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "on",
+      "label": "b3-persistent-d18-on"
+    },
+    {
+      "block": 2,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "off",
+      "label": "b3-persistent-d18-off"
+    },
+    {
+      "block": 2,
+      "case": "transient",
+      "delay": 12,
+      "arm": "on",
+      "label": "b3-transient-d12-on"
+    },
+    {
+      "block": 2,
+      "case": "transient",
+      "delay": 12,
+      "arm": "off",
+      "label": "b3-transient-d12-off"
+    },
+    {
+      "block": 2,
+      "case": "transient",
+      "delay": 30,
+      "arm": "on",
+      "label": "b3-transient-d30-on"
+    },
+    {
+      "block": 2,
+      "case": "transient",
+      "delay": 30,
+      "arm": "off",
+      "label": "b3-transient-d30-off"
+    },
+    {
+      "block": 2,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "off",
+      "label": "b3-persistent-d30-off"
+    },
+    {
+      "block": 2,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "on",
+      "label": "b3-persistent-d30-on"
+    },
+    {
+      "block": 2,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "on",
+      "label": "b3-persistent-d12-on"
+    },
+    {
+      "block": 2,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "off",
+      "label": "b3-persistent-d12-off"
+    },
+    {
+      "block": 2,
+      "case": "transient",
+      "delay": 9,
+      "arm": "on",
+      "label": "b3-transient-d9-on"
+    },
+    {
+      "block": 2,
+      "case": "transient",
+      "delay": 9,
+      "arm": "off",
+      "label": "b3-transient-d9-off"
+    },
+    {
+      "block": 2,
+      "case": "transient",
+      "delay": 0,
+      "arm": "none",
+      "label": "b3-transient-d0-none"
+    },
+    {
+      "block": 2,
+      "case": "transient",
+      "delay": 0,
+      "arm": "off",
+      "label": "b3-transient-d0-off"
+    },
+    {
+      "block": 2,
+      "case": "transient",
+      "delay": 0,
+      "arm": "on",
+      "label": "b3-transient-d0-on"
+    },
+    {
+      "block": 2,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "none",
+      "label": "b3-persistent-d0-none"
+    },
+    {
+      "block": 2,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "on",
+      "label": "b3-persistent-d0-on"
+    },
+    {
+      "block": 2,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "off",
+      "label": "b3-persistent-d0-off"
+    },
+    {
+      "block": 2,
+      "case": "transient",
+      "delay": 18,
+      "arm": "off",
+      "label": "b3-transient-d18-off"
+    },
+    {
+      "block": 2,
+      "case": "transient",
+      "delay": 18,
+      "arm": "on",
+      "label": "b3-transient-d18-on"
+    },
+    {
+      "block": 2,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "off",
+      "label": "b3-persistent-d9-off"
+    },
+    {
+      "block": 2,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "on",
+      "label": "b3-persistent-d9-on"
+    },
+    {
+      "block": 3,
+      "case": "transient",
+      "delay": 18,
+      "arm": "on",
+      "label": "b4-transient-d18-on"
+    },
+    {
+      "block": 3,
+      "case": "transient",
+      "delay": 18,
+      "arm": "off",
+      "label": "b4-transient-d18-off"
+    },
+    {
+      "block": 3,
+      "case": "transient",
+      "delay": 9,
+      "arm": "off",
+      "label": "b4-transient-d9-off"
+    },
+    {
+      "block": 3,
+      "case": "transient",
+      "delay": 9,
+      "arm": "on",
+      "label": "b4-transient-d9-on"
+    },
+    {
+      "block": 3,
+      "case": "transient",
+      "delay": 30,
+      "arm": "on",
+      "label": "b4-transient-d30-on"
+    },
+    {
+      "block": 3,
+      "case": "transient",
+      "delay": 30,
+      "arm": "off",
+      "label": "b4-transient-d30-off"
+    },
+    {
+      "block": 3,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "none",
+      "label": "b4-persistent-d0-none"
+    },
+    {
+      "block": 3,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "off",
+      "label": "b4-persistent-d12-off"
+    },
+    {
+      "block": 3,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "on",
+      "label": "b4-persistent-d12-on"
+    },
+    {
+      "block": 3,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "on",
+      "label": "b4-persistent-d18-on"
+    },
+    {
+      "block": 3,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "off",
+      "label": "b4-persistent-d18-off"
+    },
+    {
+      "block": 3,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "on",
+      "label": "b4-persistent-d9-on"
+    },
+    {
+      "block": 3,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "off",
+      "label": "b4-persistent-d9-off"
+    },
+    {
+      "block": 3,
+      "case": "transient",
+      "delay": 0,
+      "arm": "off",
+      "label": "b4-transient-d0-off"
+    },
+    {
+      "block": 3,
+      "case": "transient",
+      "delay": 0,
+      "arm": "on",
+      "label": "b4-transient-d0-on"
+    },
+    {
+      "block": 3,
+      "case": "transient",
+      "delay": 12,
+      "arm": "off",
+      "label": "b4-transient-d12-off"
+    },
+    {
+      "block": 3,
+      "case": "transient",
+      "delay": 12,
+      "arm": "on",
+      "label": "b4-transient-d12-on"
+    },
+    {
+      "block": 3,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "on",
+      "label": "b4-persistent-d0-on"
+    },
+    {
+      "block": 3,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "off",
+      "label": "b4-persistent-d0-off"
+    },
+    {
+      "block": 3,
+      "case": "transient",
+      "delay": 0,
+      "arm": "none",
+      "label": "b4-transient-d0-none"
+    },
+    {
+      "block": 3,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "off",
+      "label": "b4-persistent-d30-off"
+    },
+    {
+      "block": 3,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "on",
+      "label": "b4-persistent-d30-on"
+    },
+    {
+      "block": 4,
+      "case": "transient",
+      "delay": 0,
+      "arm": "none",
+      "label": "b5-transient-d0-none"
+    },
+    {
+      "block": 4,
+      "case": "transient",
+      "delay": 0,
+      "arm": "on",
+      "label": "b5-transient-d0-on"
+    },
+    {
+      "block": 4,
+      "case": "transient",
+      "delay": 0,
+      "arm": "off",
+      "label": "b5-transient-d0-off"
+    },
+    {
+      "block": 4,
+      "case": "transient",
+      "delay": 30,
+      "arm": "on",
+      "label": "b5-transient-d30-on"
+    },
+    {
+      "block": 4,
+      "case": "transient",
+      "delay": 30,
+      "arm": "off",
+      "label": "b5-transient-d30-off"
+    },
+    {
+      "block": 4,
+      "case": "transient",
+      "delay": 9,
+      "arm": "off",
+      "label": "b5-transient-d9-off"
+    },
+    {
+      "block": 4,
+      "case": "transient",
+      "delay": 9,
+      "arm": "on",
+      "label": "b5-transient-d9-on"
+    },
+    {
+      "block": 4,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "off",
+      "label": "b5-persistent-d0-off"
+    },
+    {
+      "block": 4,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "on",
+      "label": "b5-persistent-d0-on"
+    },
+    {
+      "block": 4,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "off",
+      "label": "b5-persistent-d30-off"
+    },
+    {
+      "block": 4,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "on",
+      "label": "b5-persistent-d30-on"
+    },
+    {
+      "block": 4,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "off",
+      "label": "b5-persistent-d9-off"
+    },
+    {
+      "block": 4,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "on",
+      "label": "b5-persistent-d9-on"
+    },
+    {
+      "block": 4,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "on",
+      "label": "b5-persistent-d12-on"
+    },
+    {
+      "block": 4,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "off",
+      "label": "b5-persistent-d12-off"
+    },
+    {
+      "block": 4,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "off",
+      "label": "b5-persistent-d18-off"
+    },
+    {
+      "block": 4,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "on",
+      "label": "b5-persistent-d18-on"
+    },
+    {
+      "block": 4,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "none",
+      "label": "b5-persistent-d0-none"
+    },
+    {
+      "block": 4,
+      "case": "transient",
+      "delay": 12,
+      "arm": "on",
+      "label": "b5-transient-d12-on"
+    },
+    {
+      "block": 4,
+      "case": "transient",
+      "delay": 12,
+      "arm": "off",
+      "label": "b5-transient-d12-off"
+    },
+    {
+      "block": 4,
+      "case": "transient",
+      "delay": 18,
+      "arm": "off",
+      "label": "b5-transient-d18-off"
+    },
+    {
+      "block": 4,
+      "case": "transient",
+      "delay": 18,
+      "arm": "on",
+      "label": "b5-transient-d18-on"
+    },
+    {
+      "block": 5,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "on",
+      "label": "b6-persistent-d0-on"
+    },
+    {
+      "block": 5,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "off",
+      "label": "b6-persistent-d0-off"
+    },
+    {
+      "block": 5,
+      "case": "transient",
+      "delay": 0,
+      "arm": "on",
+      "label": "b6-transient-d0-on"
+    },
+    {
+      "block": 5,
+      "case": "transient",
+      "delay": 0,
+      "arm": "off",
+      "label": "b6-transient-d0-off"
+    },
+    {
+      "block": 5,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "on",
+      "label": "b6-persistent-d12-on"
+    },
+    {
+      "block": 5,
+      "case": "persistent",
+      "delay": 12,
+      "arm": "off",
+      "label": "b6-persistent-d12-off"
+    },
+    {
+      "block": 5,
+      "case": "transient",
+      "delay": 9,
+      "arm": "on",
+      "label": "b6-transient-d9-on"
+    },
+    {
+      "block": 5,
+      "case": "transient",
+      "delay": 9,
+      "arm": "off",
+      "label": "b6-transient-d9-off"
+    },
+    {
+      "block": 5,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "on",
+      "label": "b6-persistent-d9-on"
+    },
+    {
+      "block": 5,
+      "case": "persistent",
+      "delay": 9,
+      "arm": "off",
+      "label": "b6-persistent-d9-off"
+    },
+    {
+      "block": 5,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "on",
+      "label": "b6-persistent-d30-on"
+    },
+    {
+      "block": 5,
+      "case": "persistent",
+      "delay": 30,
+      "arm": "off",
+      "label": "b6-persistent-d30-off"
+    },
+    {
+      "block": 5,
+      "case": "transient",
+      "delay": 18,
+      "arm": "on",
+      "label": "b6-transient-d18-on"
+    },
+    {
+      "block": 5,
+      "case": "transient",
+      "delay": 18,
+      "arm": "off",
+      "label": "b6-transient-d18-off"
+    },
+    {
+      "block": 5,
+      "case": "transient",
+      "delay": 12,
+      "arm": "off",
+      "label": "b6-transient-d12-off"
+    },
+    {
+      "block": 5,
+      "case": "transient",
+      "delay": 12,
+      "arm": "on",
+      "label": "b6-transient-d12-on"
+    },
+    {
+      "block": 5,
+      "case": "persistent",
+      "delay": 0,
+      "arm": "none",
+      "label": "b6-persistent-d0-none"
+    },
+    {
+      "block": 5,
+      "case": "transient",
+      "delay": 30,
+      "arm": "off",
+      "label": "b6-transient-d30-off"
+    },
+    {
+      "block": 5,
+      "case": "transient",
+      "delay": 30,
+      "arm": "on",
+      "label": "b6-transient-d30-on"
+    },
+    {
+      "block": 5,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "off",
+      "label": "b6-persistent-d18-off"
+    },
+    {
+      "block": 5,
+      "case": "persistent",
+      "delay": 18,
+      "arm": "on",
+      "label": "b6-persistent-d18-on"
+    },
+    {
+      "block": 5,
+      "case": "transient",
+      "delay": 0,
+      "arm": "none",
+      "label": "b6-transient-d0-none"
+    }
+  ],
+  "design": "One complete warmup block (-1), six measured blocks, adjacent pairs counterbalanced 3 each way within cell. One no-action per case/block. Restart all three servers before each run. Frozen original survival LSTM and requests. Fixed batch 32, 3-window horizon, shared eligibility, candidate ordering, routing and cost inputs. Delay in milliseconds added synchronously to each copy in both arms, C=0.731668 + delay. OFF takes best eligible move regardless of net, ON requires net > 0. Charge replay plus frozen prediction time once. Positive paired OFF minus ON favours gate. All 10 means and descriptive 95% paired t intervals (df=5), copy counts, unused copies, and elapsed install cost. No selection on timing. Abort on errors and retain incomplete runs. Levels chosen using earlier benefit logs; same two traces reused. Stress test, not new natural costs or an independent workload sample."
+}

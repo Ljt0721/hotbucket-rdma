@@ -1,0 +1,12 @@
+rpgm_H20 N=32 ewma: node-aware - thesis -0.18 pt, better in 3/10
+rpgm_H20 N=32 lstm: node-aware - thesis -0.75 pt, better in 4/10
+rpgm_H20 N=32 oracle: node-aware - thesis +3.07 pt, better in 10/10
+rpgm_H20 N=32 ridge_nb: node-aware - thesis +0.24 pt, better in 5/10
+rpgm_H60 N=16 ewma: node-aware - thesis +0.08 pt, better in 6/10
+rpgm_H60 N=16 lstm: node-aware - thesis +0.12 pt, better in 6/10
+rpgm_H60 N=16 oracle: node-aware - thesis +4.41 pt, better in 10/10
+rpgm_H60 N=16 ridge_nb: node-aware - thesis +0.33 pt, better in 7/10
+rpgm_H60 N=32 ewma: node-aware - thesis -0.10 pt, better in 5/10
+rpgm_H60 N=32 lstm: node-aware - thesis +0.13 pt, better in 4/10
+rpgm_H60 N=32 oracle: node-aware - thesis +3.07 pt, better in 10/10
+rpgm_H60 N=32 ridge_nb: node-aware - thesis +0.34 pt, better in 6/10

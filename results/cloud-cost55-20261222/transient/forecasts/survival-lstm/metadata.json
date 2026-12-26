@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "plan_sha256": "f4da35dd91e5b3cb7c41191d0045a7852bf6b44a9fe267a363ee7bcbaa095cde",
+  "forecasts_sha256": "f4605259b50469ff37da99503ea3ebd03db8967c7abfc188c2a634796ba3727a",
+  "checkpoint": "lstm-seed42",
+  "checkpoint_sha256": "42c4a98e2434e0e8c0db61e221829c9ab6483cb4e5b87d01c4fc4a9cc9a1834b",
+  "total_prediction_ms": 4.366900000009721,
+  "source_sha256": "b64d53c8019d54c6be70eb6d46fbb21e2244cdb2f0b5e4273dcdeffe225651b5",
+  "scope": "Past-only CPU frozen forecasts; separate call-time accounting, not live VM inference. Models selected by existing development MSE, never this replay's wall time."
+}

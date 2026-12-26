@@ -1,0 +1,19 @@
+setting,table,LSTM,baseline,saving,margin
+"Twitter, 1 group",5.6,5.24,EWMA,5.25,-0.01
+"Wikipedia, 1 h",5.6,4.41,Last,4.57,-0.16
+"Alibaba, 5 min",5.6,26.74,Ridge,26.76,-0.02
+"Alibaba, 15 min",5.6,26.64,Last,26.64,0.00
+"Alibaba, 30 min",5.6,26.49,EWMA,26.57,-0.08
+"Alibaba, 60 min",5.6,26.46,Ridge,26.46,0.00
+"v1, 5 min",5.7,19.84,Ridge,18.83,1.01
+"v1, 10 min",5.10,15.731,Ridge,13.140,2.591
+"v1, 10 min, early",5.10,7.714,Ridge,7.690,0.024
+"v4, 10 min",5.8,32.00,EWMA,31.98,0.02
+"v4, 60 min",5.10,29.703,EWMA,29.251,0.452
+"v4, 60 min, early",5.10,27.913,EWMA,27.470,0.443
+"AIS Jan, 5 min",5.13,28.295,Ridge,28.194,0.101
+"AIS Jan, 60 min",5.13,26.874,EWMA,27.131,-0.257
+"AIS Jul, 5 min",5.13,29.949,Ridge,29.929,0.020
+"AIS Jul, 60 min",5.13,28.627,EWMA,28.898,-0.271
+"Group, 5 min",5.13,13.292,EWMA,11.403,1.889
+"Group, 30 min",5.13,2.628,EWMA,2.884,-0.256

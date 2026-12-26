@@ -1,0 +1,6 @@
+{
+  "url": "https://cache-datasets.s3.amazonaws.com/cache_dataset_txt/2023_metaCDN/reag0c01_20230315_20230322_0.2000.csv.zst",
+  "etag": "\"522c61a7211b7fd69a0660a240eb9740-76\"",
+  "range": "bytes 0-2097151/632922712",
+  "sha256": "122ec2b1a93e20e57db2a564b45c8a8478397766ef98bf9a5dde2be066b50e5a"
+}

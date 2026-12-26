@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "rows": 14303,
+  "verified_gets": 8192,
+  "logical_gets": 8192,
+  "backend_gets": 8192,
+  "coalesced_gets": 0,
+  "peak_overlapping_get_rpcs": 3,
+  "receiver_matched_rpcs": 14515,
+  "workload_sha256": "f347b44f7a2374e419f5a0bdc254b352a400819828543955db0c9c22c2c7c118"
+}
